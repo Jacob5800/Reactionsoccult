@@ -2390,6 +2390,11 @@ local tbl =
 							},
 							
 							{
+								"dfb83f28-ec59-f11f-8de2-f8e17fbea826",
+								true,
+							},
+							
+							{
 								"f3f536e5-c709-78f6-add9-bf5e997cf396",
 								true,
 							},
@@ -2451,8 +2456,8 @@ local tbl =
 							},
 							
 							{
-								"5a850803-fc48-8ace-a599-32068f92f43f",
-								false,
+								"f7e25753-e595-ac97-a661-55953b56bdcc",
+								true,
 							},
 							
 							{
@@ -2730,6 +2735,44 @@ local tbl =
 						uuid = "5a850803-fc48-8ace-a599-32068f92f43f",
 						version = 3,
 					},
+				},
+				
+				{
+					data = 
+					{
+						buffCheckType = 2,
+						buffID = 4802,
+						name = "Target Missing Mesmerize",
+						uuid = "dfb83f28-ec59-f11f-8de2-f8e17fbea826",
+						version = 3,
+					},
+					inheritedIndex = 7,
+				},
+				
+				{
+					data = 
+					{
+						category = "Filter",
+						conditions = 
+						{
+							
+							{
+								"5a850803-fc48-8ace-a599-32068f92f43f",
+								false,
+							},
+							
+							{
+								"dfb83f28-ec59-f11f-8de2-f8e17fbea826",
+								false,
+							},
+						},
+						matchAnyBuff = true,
+						name = "Skip Silver",
+						partyTargetNumber = 0,
+						uuid = "f7e25753-e595-ac97-a661-55953b56bdcc",
+						version = 3,
+					},
+					inheritedIndex = 8,
 				},
 				
 				{
@@ -4087,6 +4130,323 @@ local tbl =
 	{
 		data = 
 		{
+			actions = 
+			{
+				
+				{
+					data = 
+					{
+						aType = "ACR",
+						conditions = 
+						{
+							
+							{
+								"b034de80-7d16-e855-a259-d07be653f171",
+								true,
+							},
+							
+							{
+								"5a39595c-5fbb-f7e6-81fd-8cbe99c9b656",
+								true,
+							},
+							
+							{
+								"ca832d3d-302e-96ad-acdb-c6564268f49f",
+								true,
+							},
+							
+							{
+								"3fc58ca3-344f-5cfd-8f4e-dc50d4cec52a",
+								true,
+							},
+							
+							{
+								"363b704e-305b-a8af-90ff-dfae61d2ee2b",
+								true,
+							},
+							
+							{
+								"b58bfed5-6680-6a5a-aa6b-f66741904197",
+								true,
+							},
+							
+							{
+								"637c5634-e5df-5ade-a9a6-2a7bad33828b",
+								true,
+							},
+							
+							{
+								"801e0269-1d82-deb1-b999-73711cdbb31b",
+								true,
+							},
+							
+							{
+								"b639e15b-5616-da52-b31a-8c2e0d082491",
+								true,
+							},
+							
+							{
+								"b78ae6b7-88ee-d555-bfc5-0685a2a8ccb2",
+								true,
+							},
+							
+							{
+								"9c18b106-b9cc-fc69-93c8-48bd4ba9795d",
+								true,
+							},
+							
+							{
+								"85679daa-48a7-d762-a67f-db97bb4e5b4c",
+								true,
+							},
+							
+							{
+								"aa3e6de3-b80e-0f59-ab1f-b792932de15c",
+								true,
+							},
+							
+							{
+								"4116f778-0076-dd24-823d-38144b8bffc4",
+								true,
+							},
+						},
+						endIfUsed = true,
+						gVar = "ACR_RikuWAR3_Hotbar_DutyAction4",
+						name = "Mesmerize",
+						targetType = "Current Target",
+						uuid = "e96172c2-44a4-ab5f-8cf7-93e53c996277",
+						variableIsHover = true,
+						variableTogglesType = 2,
+						version = 2.1,
+					},
+				},
+			},
+			conditions = 
+			{
+				
+				{
+					data = 
+					{
+						category = "Self",
+						conditionType = 12,
+						dequeueIfLuaFalse = true,
+						localMapIDList = 
+						{
+							1252,
+							1346,
+						},
+						name = "Occult Crescent",
+						uuid = "b034de80-7d16-e855-a259-d07be653f171",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						buffID = 4805,
+						category = "Self",
+						dequeueIfLuaFalse = true,
+						name = "Is Dancer",
+						uuid = "5a39595c-5fbb-f7e6-81fd-8cbe99c9b656",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						category = "Lua",
+						conditionLua = "return ACR.IsActive()",
+						dequeueIfLuaFalse = true,
+						name = "Is Bot Running",
+						uuid = "ca832d3d-302e-96ad-acdb-c6564268f49f",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						category = "Self",
+						conditionType = 7,
+						dequeueIfLuaFalse = true,
+						name = "Self In Combat",
+						uuid = "3fc58ca3-344f-5cfd-8f4e-dc50d4cec52a",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						category = "Self",
+						conditionType = 2,
+						dequeueIfLuaFalse = true,
+						name = "Self Living",
+						uuid = "363b704e-305b-a8af-90ff-dfae61d2ee2b",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						buffCheckType = 2,
+						buffID = 418,
+						category = "Self",
+						dequeueIfLuaFalse = true,
+						name = "Self Missing Transcendent",
+						uuid = "b58bfed5-6680-6a5a-aa6b-f66741904197",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						conditionType = 5,
+						dequeueIfLuaFalse = true,
+						name = "Target In Combat",
+						uuid = "637c5634-e5df-5ade-a9a6-2a7bad33828b",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						actionID = 46605,
+						category = "Self",
+						comparator = 2,
+						conditionType = 4,
+						dequeueIfLuaFalse = true,
+						name = "Mesmerize CD",
+						uuid = "b78ae6b7-88ee-d555-bfc5-0685a2a8ccb2",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						comparator = 2,
+						conditionType = 6,
+						inRangeValue = 30,
+						name = "Target <= 30y",
+						uuid = "b639e15b-5616-da52-b31a-8c2e0d082491",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						category = "Lua",
+						conditionLua = "return data.ocCombatTimer ~= nil and TimeSince(data.ocCombatTimer) > 2400",
+						dequeueIfLuaFalse = true,
+						name = "Combat > 2.4s",
+						uuid = "801e0269-1d82-deb1-b999-73711cdbb31b",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						category = "Lua",
+						conditionLua = "return true",
+						dequeueIfLuaFalse = true,
+						name = "Flip To Disable Action",
+						uuid = "aa3e6de3-b80e-0f59-ab1f-b792932de15c",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						buffCheckType = 2,
+						buffID = 4802,
+						name = "Target Missing Mesmerize",
+						uuid = "e5726805-1ebe-42d6-85b9-8af86216d5bf",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						buffCheckType = 3,
+						buffDuration = 10,
+						buffID = 4802,
+						comparator = 2,
+						name = "Target Mesmerize Fading",
+						uuid = "1f206da8-906b-3a0a-886f-5a336c3b02e8",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						buffCheckType = 2,
+						buffID = 4264,
+						name = "Target Missing Silver Sickness",
+						uuid = "9c18b106-b9cc-fc69-93c8-48bd4ba9795d",
+						version = 3,
+					},
+					inheritedIndex = 14,
+				},
+				
+				{
+					data = 
+					{
+						category = "Filter",
+						conditions = 
+						{
+							
+							{
+								"e5726805-1ebe-42d6-85b9-8af86216d5bf",
+								true,
+							},
+							
+							{
+								"1f206da8-906b-3a0a-886f-5a336c3b02e8",
+								true,
+							},
+						},
+						matchAnyBuff = true,
+						name = "Mesmerize Needed",
+						partyTargetNumber = 0,
+						uuid = "85679daa-48a7-d762-a67f-db97bb4e5b4c",
+						version = 3,
+					},
+					inheritedIndex = 15,
+				},
+				
+				{
+					data = 
+					{
+						category = "Lua",
+						conditionLua = "return OCGUI.GetToggle(\"Mesmerize\")",
+						name = "Toggle",
+						uuid = "4116f778-0076-dd24-823d-38144b8bffc4",
+						version = 3,
+					},
+				},
+			},
+			displayPath = "Both Zones/Phantom Jobs/Dancer",
+			name = "P. Dancer Mesmerize",
+			throttleTime = 100,
+			uuid = "c73710d9-5509-2421-a8d9-a316c9855339",
+			version = 2,
+		},
+	},
+	
+	{
+		data = 
+		{
 			displayPath = "Both Zones/Phantom Jobs",
 			name = "Dragoon",
 			uuid = "8c8cd954-6c05-5022-9aa3-36a935fad650",
@@ -5038,11 +5398,6 @@ local tbl =
 							},
 							
 							{
-								"5c84db7a-5a39-f23e-be46-a4cb18d08ff8",
-								true,
-							},
-							
-							{
 								"0a49f18a-75ad-dbf1-9ca1-e4c496d8eead",
 								true,
 							},
@@ -5076,18 +5431,6 @@ local tbl =
 						dequeueIfLuaFalse = true,
 						name = "Phantom Geomancer",
 						uuid = "dc067595-2ebe-4625-a548-1a90499d46f1",
-						version = 3,
-					},
-				},
-				
-				{
-					data = 
-					{
-						category = "Lua",
-						conditionLua = "return OCGUI.GetToggle(\"Levitate\")",
-						dequeueIfLuaFalse = true,
-						name = "Button Enabled",
-						uuid = "5c84db7a-5a39-f23e-be46-a4cb18d08ff8",
 						version = 3,
 					},
 				},
@@ -7305,13 +7648,24 @@ local tbl =
 				{
 					data = 
 					{
-						aType = "Lua",
-						actionLua = "_G[\"ACR_\" .. gACRSelectedProfiles[TensorCore.mGetPlayer().job] .. \"_Hotbar_DutyAction4\"] = true\nself.used = true",
-						alertColor = -1,
-						alertPriority = 3,
-						alertText = "Low Spellblade",
+						aType = "ACR",
 						conditions = 
 						{
+							
+							{
+								"66a0e6e1-3fbc-1f2e-926b-1a64f77b30be",
+								true,
+							},
+							
+							{
+								"bd520528-de6e-dd63-8c2f-b13e1078b8d5",
+								true,
+							},
+							
+							{
+								"b6ad7ef9-1940-1236-bf8d-c1d2c24df384",
+								true,
+							},
 							
 							{
 								"646f4741-2189-523d-b322-d342eff3b1ac",
@@ -7329,17 +7683,7 @@ local tbl =
 							},
 							
 							{
-								"bd520528-de6e-dd63-8c2f-b13e1078b8d5",
-								true,
-							},
-							
-							{
-								"c3d8a1f7-5e92-4b3a-9c16-8f2d0e7a4b59",
-								true,
-							},
-							
-							{
-								"d81c6985-e446-ec27-a6f7-63bff52ae445",
+								"85fc5f4c-f677-695e-b820-0f32505fcee4",
 								true,
 							},
 							
@@ -7349,24 +7693,16 @@ local tbl =
 							},
 							
 							{
-								"66a0e6e1-3fbc-1f2e-926b-1a64f77b30be",
-								true,
-							},
-							
-							{
-								"b2873652-fafa-8116-85c3-0bcf9e9f225e",
-								true,
-							},
-							
-							{
-								"85fc5f4c-f677-695e-b820-0f32505fcee4",
+								"ba079168-9051-fc76-8d50-5838b9fd8a36",
 								true,
 							},
 						},
-						endIfUsed = true,
-						gVar = "ACR_TensorMagnum3_CD",
-						name = "Self Blazing Missing",
-						uuid = "b4bca4ee-8425-3c9d-b0d2-8a512a259c5d",
+						gVar = "ACR_RikuWAR3_Hotbar_DutyAction4",
+						name = "Blazing Spellblade",
+						targetType = "Current Target",
+						uuid = "cabf174d-d253-c29b-8c88-3b00b8107c1a",
+						variableIsHover = true,
+						variableTogglesType = 2,
 						version = 2.1,
 					},
 				},
@@ -7374,186 +7710,9 @@ local tbl =
 				{
 					data = 
 					{
-						aType = "Lua",
-						actionLua = "_G[\"ACR_\" .. gACRSelectedProfiles[TensorCore.mGetPlayer().job] .. \"_Hotbar_DutyAction4\"] = true\nself.used = true",
-						alertColor = -1,
-						alertPriority = 3,
-						alertText = "Low Spellblade",
+						aType = "ACR",
 						conditions = 
 						{
-							
-							{
-								"646f4741-2189-523d-b322-d342eff3b1ac",
-								true,
-							},
-							
-							{
-								"56223365-8388-f8e6-85ad-ad4ae4271380",
-								true,
-							},
-							
-							{
-								"6500ed18-f48e-10a5-9639-02727a1485c8",
-								true,
-							},
-							
-							{
-								"bd520528-de6e-dd63-8c2f-b13e1078b8d5",
-								true,
-							},
-							
-							{
-								"c3d8a1f7-5e92-4b3a-9c16-8f2d0e7a4b59",
-								true,
-							},
-							
-							{
-								"d81c6985-e446-ec27-a6f7-63bff52ae445",
-								true,
-							},
-							
-							{
-								"951c9b82-5570-bfd1-bfd6-30d778f703f4",
-								true,
-							},
-							
-							{
-								"66a0e6e1-3fbc-1f2e-926b-1a64f77b30be",
-								true,
-							},
-							
-							{
-								"76763df1-edbf-8932-8e24-33bea7bf4fc3",
-								true,
-							},
-							
-							{
-								"85fc5f4c-f677-695e-b820-0f32505fcee4",
-								true,
-							},
-						},
-						endIfUsed = true,
-						gVar = "ACR_TensorMagnum3_CD",
-						name = "Target Blazing Missing",
-						uuid = "03771955-c73d-5942-9491-cb6c6504547d",
-						version = 2.1,
-					},
-				},
-				
-				{
-					data = 
-					{
-						aType = "Lua",
-						actionLua = "_G[\"ACR_\" .. gACRSelectedProfiles[TensorCore.mGetPlayer().job] .. \"_Hotbar_DutyAction4\"] = true\nself.used = true",
-						alertColor = -1,
-						alertPriority = 3,
-						alertText = "Low Spellblade",
-						conditions = 
-						{
-							
-							{
-								"646f4741-2189-523d-b322-d342eff3b1ac",
-								true,
-							},
-							
-							{
-								"56223365-8388-f8e6-85ad-ad4ae4271380",
-								true,
-							},
-							
-							{
-								"6500ed18-f48e-10a5-9639-02727a1485c8",
-								true,
-							},
-							
-							{
-								"bd520528-de6e-dd63-8c2f-b13e1078b8d5",
-								true,
-							},
-							
-							{
-								"c3d8a1f7-5e92-4b3a-9c16-8f2d0e7a4b59",
-								true,
-							},
-							
-							{
-								"d81c6985-e446-ec27-a6f7-63bff52ae445",
-								true,
-							},
-							
-							{
-								"951c9b82-5570-bfd1-bfd6-30d778f703f4",
-								true,
-							},
-							
-							{
-								"66a0e6e1-3fbc-1f2e-926b-1a64f77b30be",
-								true,
-							},
-							
-							{
-								"e69d5f82-fbef-17bd-8b3a-06007b5000ad",
-								true,
-							},
-							
-							{
-								"85fc5f4c-f677-695e-b820-0f32505fcee4",
-								true,
-							},
-						},
-						endIfUsed = true,
-						gVar = "ACR_TensorMagnum3_CD",
-						name = "Self Blazing Duration <30",
-						uuid = "79d2c2ea-2391-1577-adf9-ee3c294bee0e",
-						version = 2.1,
-					},
-				},
-				
-				{
-					data = 
-					{
-						aType = "Lua",
-						actionLua = "_G[\"ACR_\" .. gACRSelectedProfiles[TensorCore.mGetPlayer().job] .. \"_Hotbar_DutyAction3\"] = true\nself.used = true",
-						alertColor = -1,
-						alertPriority = 3,
-						alertText = "Low Spellblade",
-						conditions = 
-						{
-							
-							{
-								"646f4741-2189-523d-b322-d342eff3b1ac",
-								true,
-							},
-							
-							{
-								"56223365-8388-f8e6-85ad-ad4ae4271380",
-								true,
-							},
-							
-							{
-								"6500ed18-f48e-10a5-9639-02727a1485c8",
-								true,
-							},
-							
-							{
-								"bd520528-de6e-dd63-8c2f-b13e1078b8d5",
-								true,
-							},
-							
-							{
-								"c3d8a1f7-5e92-4b3a-9c16-8f2d0e7a4b59",
-								true,
-							},
-							
-							{
-								"d81c6985-e446-ec27-a6f7-63bff52ae445",
-								true,
-							},
-							
-							{
-								"daacf4f1-a442-964a-be27-431565da9a6d",
-								true,
-							},
 							
 							{
 								"a5553312-db6f-f02c-bb2c-8850332433a2",
@@ -7561,33 +7720,14 @@ local tbl =
 							},
 							
 							{
-								"951c9b82-5570-bfd1-bfd6-30d778f703f4",
-								false,
+								"bd520528-de6e-dd63-8c2f-b13e1078b8d5",
+								true,
 							},
 							
 							{
-								"85fc5f4c-f677-695e-b820-0f32505fcee4",
+								"b6ad7ef9-1940-1236-bf8d-c1d2c24df384",
 								true,
 							},
-						},
-						endIfUsed = true,
-						gVar = "ACR_TensorMagnum3_CD",
-						name = "Holy Blade (no Blazing)",
-						uuid = "a7f3c1d2-9e84-4b56-8c21-5d7a0e3f9b12",
-						version = 2.1,
-					},
-				},
-				
-				{
-					data = 
-					{
-						aType = "Lua",
-						actionLua = "_G[\"ACR_\" .. gACRSelectedProfiles[TensorCore.mGetPlayer().job] .. \"_Hotbar_DutyAction3\"] = true\nself.used = true",
-						alertColor = -1,
-						alertPriority = 3,
-						alertText = "Low Spellblade",
-						conditions = 
-						{
 							
 							{
 								"646f4741-2189-523d-b322-d342eff3b1ac",
@@ -7605,17 +7745,7 @@ local tbl =
 							},
 							
 							{
-								"bd520528-de6e-dd63-8c2f-b13e1078b8d5",
-								true,
-							},
-							
-							{
-								"c3d8a1f7-5e92-4b3a-9c16-8f2d0e7a4b59",
-								true,
-							},
-							
-							{
-								"d81c6985-e446-ec27-a6f7-63bff52ae445",
+								"85fc5f4c-f677-695e-b820-0f32505fcee4",
 								true,
 							},
 							
@@ -7623,31 +7753,13 @@ local tbl =
 								"daacf4f1-a442-964a-be27-431565da9a6d",
 								true,
 							},
-							
-							{
-								"a5553312-db6f-f02c-bb2c-8850332433a2",
-								true,
-							},
-							
-							{
-								"b2873652-fafa-8116-85c3-0bcf9e9f225e",
-								false,
-							},
-							
-							{
-								"e69d5f82-fbef-17bd-8b3a-06007b5000ad",
-								false,
-							},
-							
-							{
-								"85fc5f4c-f677-695e-b820-0f32505fcee4",
-								true,
-							},
 						},
-						endIfUsed = true,
-						gVar = "ACR_TensorMagnum3_CD",
-						name = "Holy Blade if unlocked",
-						uuid = "c1ad4b8c-37e9-2214-8d55-20e9dae89648",
+						gVar = "ACR_RikuWAR3_Hotbar_DutyAction3",
+						name = "Holy Spellblade",
+						targetType = "Current Target",
+						uuid = "d95baaef-4cca-405c-b50b-591271d40153",
+						variableIsHover = true,
+						variableTogglesType = 2,
 						version = 2.1,
 					},
 				},
@@ -7655,44 +7767,13 @@ local tbl =
 				{
 					data = 
 					{
-						aType = "Lua",
-						actionLua = "_G[\"ACR_\" .. gACRSelectedProfiles[TensorCore.mGetPlayer().job] .. \"_Hotbar_DutyAction1\"] = true\nself.used = true",
+						aType = "ACR",
 						conditions = 
 						{
 							
 							{
-								"646f4741-2189-523d-b322-d342eff3b1ac",
-								true,
-							},
-							
-							{
-								"56223365-8388-f8e6-85ad-ad4ae4271380",
-								true,
-							},
-							
-							{
-								"6500ed18-f48e-10a5-9639-02727a1485c8",
-								true,
-							},
-							
-							{
-								"bd520528-de6e-dd63-8c2f-b13e1078b8d5",
-								true,
-							},
-							
-							{
-								"c3d8a1f7-5e92-4b3a-9c16-8f2d0e7a4b59",
-								true,
-							},
-							
-							{
-								"d81c6985-e446-ec27-a6f7-63bff52ae445",
-								true,
-							},
-							
-							{
-								"f660e488-8ee9-147a-a731-27ff9701aaf6",
-								true,
+								"daacf4f1-a442-964a-be27-431565da9a6d",
+								false,
 							},
 							
 							{
@@ -7701,14 +7782,97 @@ local tbl =
 							},
 							
 							{
+								"bd520528-de6e-dd63-8c2f-b13e1078b8d5",
+								true,
+							},
+							
+							{
+								"b6ad7ef9-1940-1236-bf8d-c1d2c24df384",
+								true,
+							},
+							
+							{
+								"646f4741-2189-523d-b322-d342eff3b1ac",
+								true,
+							},
+							
+							{
+								"56223365-8388-f8e6-85ad-ad4ae4271380",
+								true,
+							},
+							
+							{
+								"6500ed18-f48e-10a5-9639-02727a1485c8",
+								true,
+							},
+							
+							{
 								"85fc5f4c-f677-695e-b820-0f32505fcee4",
 								true,
 							},
 						},
-						endIfUsed = true,
-						gVar = "ACR_TensorMagnum3_CD",
-						name = "Revert to Sundering",
-						uuid = "5e6fc821-6102-2f72-bd1d-e78d5e9a7bdb",
+						gVar = "ACR_RikuWAR3_Hotbar_DutyAction1",
+						name = "Sundering Spellblade",
+						targetType = "Current Target",
+						uuid = "4be473ec-abc8-ba0a-bef8-dffc4da85774",
+						variableIsHover = true,
+						variableTogglesType = 2,
+						version = 2.1,
+					},
+				},
+				
+				{
+					data = 
+					{
+						aType = "ACR",
+						conditions = 
+						{
+							
+							{
+								"ade8ca59-09be-f1c3-ab5e-f36c99da7a7a",
+								true,
+							},
+							
+							{
+								"bd520528-de6e-dd63-8c2f-b13e1078b8d5",
+								true,
+							},
+							
+							{
+								"646f4741-2189-523d-b322-d342eff3b1ac",
+								true,
+							},
+							
+							{
+								"56223365-8388-f8e6-85ad-ad4ae4271380",
+								true,
+							},
+							
+							{
+								"6500ed18-f48e-10a5-9639-02727a1485c8",
+								true,
+							},
+							
+							{
+								"85fc5f4c-f677-695e-b820-0f32505fcee4",
+								true,
+							},
+							
+							{
+								"1db96591-ff79-a815-a7b2-036a2296f103",
+								true,
+							},
+							
+							{
+								"4ca03e85-7cbf-8ca6-91e8-6e85a3f62461",
+								true,
+							},
+						},
+						gVar = "ACR_RikuWAR3_Hotbar_DutyAction2",
+						name = "Magic Shell",
+						uuid = "3aa79562-ccf6-4792-acff-ac4772e9f5e1",
+						variableIsHover = true,
+						variableTogglesType = 2,
 						version = 2.1,
 					},
 				},
@@ -7750,7 +7914,6 @@ local tbl =
 					{
 						category = "Lua",
 						conditionLua = "return ACR.IsActive()",
-						dequeueIfLuaFalse = true,
 						name = "Bot Running",
 						uuid = "6500ed18-f48e-10a5-9639-02727a1485c8",
 						version = 3,
@@ -7762,7 +7925,7 @@ local tbl =
 					{
 						category = "Self",
 						conditionType = 7,
-						dequeueIfLuaFalse = true,
+						name = "In Combat",
 						uuid = "bd520528-de6e-dd63-8c2f-b13e1078b8d5",
 						version = 3,
 					},
@@ -7772,82 +7935,38 @@ local tbl =
 					data = 
 					{
 						category = "Lua",
-						conditionLua = "return true",
-						dequeueIfLuaFalse = true,
+						conditionLua = "return OCGUI.GetToggle(\"Mystic Skills\")",
 						name = "Toggle",
-						uuid = "d81c6985-e446-ec27-a6f7-63bff52ae445",
+						uuid = "85fc5f4c-f677-695e-b820-0f32505fcee4",
 						version = 3,
 					},
+					inheritedIndex = 5,
 				},
 				
 				{
 					data = 
 					{
-						category = "Lua",
-						conditionLua = "return (ActionList:Get(5,31):CanCastResult() ~= 579)",
-						dequeueIfLuaFalse = true,
-						name = "Sundering Unlocked",
-						uuid = "f660e488-8ee9-147a-a731-27ff9701aaf6",
-						version = 3,
-					},
-				},
-				
-				{
-					data = 
-					{
-						actionCDValue = 3,
-						actionID = 46591,
-						buffCheckType = 2,
-						buffID = 4232,
-						category = "Self",
 						comparator = 2,
-						conditionType = 4,
-						dequeueIfLuaFalse = true,
-						name = "Sundering Available",
-						uuid = "fb8ebcda-f865-6a5c-a568-729538b3195d",
+						conditionType = 6,
+						inRangeValue = 8,
+						name = "Spellblade Range",
+						uuid = "b6ad7ef9-1940-1236-bf8d-c1d2c24df384",
 						version = 3,
 					},
+					inheritedIndex = 6,
 				},
 				
 				{
 					data = 
 					{
 						category = "Lua",
-						conditionLua = "return (ActionList:Get(5,33):CanCastResult() ~= 579)",
+						conditionLua = "local jobIndex = TensorCore.getOccultCrescentInfo()\nreturn jobIndex ~= nil and (TensorCore.getOccultCrescentJobInfo(jobIndex) or 0) >= 4",
 						dequeueIfLuaFalse = true,
-						name = "Holy Unlocked",
-						uuid = "daacf4f1-a442-964a-be27-431565da9a6d",
-						version = 3,
-					},
-				},
-				
-				{
-					data = 
-					{
-						actionCDValue = 3,
-						actionID = 46592,
-						buffCheckType = 2,
-						buffID = 4232,
-						category = "Self",
-						comparator = 2,
-						conditionType = 4,
-						dequeueIfLuaFalse = true,
-						name = "Holy Available",
-						uuid = "a5553312-db6f-f02c-bb2c-8850332433a2",
-						version = 3,
-					},
-				},
-				
-				{
-					data = 
-					{
-						category = "Lua",
-						conditionLua = "return (ActionList:Get(5,34):CanCastResult() ~= 579)",
-						dequeueIfLuaFalse = true,
-						name = "Blazing Unlocked",
+						name = "Blazing Learned",
 						uuid = "951c9b82-5570-bfd1-bfd6-30d778f703f4",
 						version = 3,
 					},
+					inheritedIndex = 7,
 				},
 				
 				{
@@ -7860,11 +7979,47 @@ local tbl =
 						category = "Self",
 						comparator = 2,
 						conditionType = 4,
-						dequeueIfLuaFalse = true,
 						name = "Blazing Available",
 						uuid = "66a0e6e1-3fbc-1f2e-926b-1a64f77b30be",
 						version = 3,
 					},
+					inheritedIndex = 8,
+				},
+				
+				{
+					data = 
+					{
+						category = "Filter",
+						conditions = 
+						{
+							
+							{
+								"e69d5f82-fbef-17bd-8b3a-06007b5000ad",
+								true,
+							},
+							
+							{
+								"b2873652-fafa-8116-85c3-0bcf9e9f225e",
+								true,
+							},
+							
+							{
+								"76763df1-edbf-8932-8e24-33bea7bf4fc3",
+								true,
+							},
+							
+							{
+								"155d1018-9e67-71a0-9ae4-89f9065d67f6",
+								true,
+							},
+						},
+						matchAnyBuff = true,
+						name = "Blazing Refresh",
+						partyTargetNumber = 0,
+						uuid = "ba079168-9051-fc76-8d50-5838b9fd8a36",
+						version = 3,
+					},
+					inheritedIndex = 9,
 				},
 				
 				{
@@ -7875,11 +8030,11 @@ local tbl =
 						buffID = 4790,
 						category = "Self",
 						comparator = 2,
-						dequeueIfLuaFalse = true,
 						name = "Self Blazing Missing",
 						uuid = "b2873652-fafa-8116-85c3-0bcf9e9f225e",
 						version = 3,
 					},
+					inheritedIndex = 10,
 				},
 				
 				{
@@ -7890,11 +8045,11 @@ local tbl =
 						buffID = 4790,
 						category = "Self",
 						comparator = 2,
-						dequeueIfLuaFalse = true,
 						name = "Self Blazing Duration",
 						uuid = "e69d5f82-fbef-17bd-8b3a-06007b5000ad",
 						version = 3,
 					},
+					inheritedIndex = 11,
 				},
 				
 				{
@@ -7904,11 +8059,11 @@ local tbl =
 						buffDuration = 30,
 						buffID = 4791,
 						comparator = 2,
-						dequeueIfLuaFalse = true,
 						name = "Target Blazing Missing",
 						uuid = "76763df1-edbf-8932-8e24-33bea7bf4fc3",
 						version = 3,
 					},
+					inheritedIndex = 12,
 				},
 				
 				{
@@ -7918,21 +8073,55 @@ local tbl =
 						buffDuration = 30,
 						buffID = 4791,
 						comparator = 2,
-						dequeueIfLuaFalse = true,
 						name = "Target Blazing Duration",
 						uuid = "155d1018-9e67-71a0-9ae4-89f9065d67f6",
 						version = 3,
 					},
+					inheritedIndex = 13,
 				},
 				
 				{
 					data = 
 					{
 						category = "Lua",
-						conditionLua = "local target = TensorCore.mGetTarget()\nif not target then return false end\nreturn TensorCore.getDistance2d(TensorCore.mGetPlayer().pos, target.pos) <= 8",
+						conditionLua = "local jobIndex = TensorCore.getOccultCrescentInfo()\nreturn jobIndex ~= nil and (TensorCore.getOccultCrescentJobInfo(jobIndex) or 0) >= 3",
 						dequeueIfLuaFalse = true,
-						name = "Target In Range (5y)",
-						uuid = "c3d8a1f7-5e92-4b3a-9c16-8f2d0e7a4b59",
+						name = "Holy Learned",
+						uuid = "daacf4f1-a442-964a-be27-431565da9a6d",
+						version = 3,
+					},
+					inheritedIndex = 14,
+				},
+				
+				{
+					data = 
+					{
+						actionCDValue = 3,
+						actionID = 46592,
+						buffCheckType = 2,
+						buffID = 4232,
+						category = "Self",
+						comparator = 2,
+						conditionType = 4,
+						name = "Holy Available",
+						uuid = "a5553312-db6f-f02c-bb2c-8850332433a2",
+						version = 3,
+					},
+					inheritedIndex = 15,
+				},
+				
+				{
+					data = 
+					{
+						actionCDValue = 3,
+						actionID = 46591,
+						buffCheckType = 2,
+						buffID = 4232,
+						category = "Self",
+						comparator = 2,
+						conditionType = 4,
+						name = "Sundering Available",
+						uuid = "fb8ebcda-f865-6a5c-a568-729538b3195d",
 						version = 3,
 					},
 				},
@@ -7941,9 +8130,40 @@ local tbl =
 					data = 
 					{
 						category = "Lua",
-						conditionLua = "return OCGUI.GetToggle(\"Mystic Skills\")",
-						name = "Toggle",
-						uuid = "85fc5f4c-f677-695e-b820-0f32505fcee4",
+						conditionLua = "local jobIndex = TensorCore.getOccultCrescentInfo()\nreturn jobIndex ~= nil and (TensorCore.getOccultCrescentJobInfo(jobIndex) or 0) >= 2",
+						dequeueIfLuaFalse = true,
+						name = "Magic Shell Learned",
+						uuid = "1db96591-ff79-a815-a7b2-036a2296f103",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						actionCDValue = 3,
+						actionID = 46590,
+						category = "Self",
+						comparator = 2,
+						conditionType = 4,
+						name = "Magic Shell Available",
+						uuid = "ade8ca59-09be-f1c3-ab5e-f36c99da7a7a",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						buffCheckType = 6,
+						buffIDList = 
+						{
+							4788,
+							4789,
+						},
+						category = "Self",
+						name = "Self Magic Shell & Honed Spellblade Missing",
+						uuid = "4ca03e85-7cbf-8ca6-91e8-6e85a3f62461",
 						version = 3,
 					},
 				},
@@ -18206,7 +18426,7 @@ local tbl =
 					data = 
 					{
 						aType = "Lua",
-						actionLua = "-- The stock Occult Crescent toggles and blacklist windows. Nothing in here is\n-- special: it is the same public API any other reaction uses to hook in.\n-- Runs once, guarded by the reaction condition:\n--   return OCGUI ~= nil and OCGUI.init == true and OCGUI.builtinsRegistered ~= true\n\n-- name, phantom job buff id, settings window tab.\n-- The tab is just a label: leave it off and the toggle lands on \"Main\", which\n-- is also where anything a third party adds without a tab ends up.\n-- OCGUI.PhantomBuffs returns a table of the buff IDs. You can also just pass the buff ID if you want.\n\nlocal builtinToggles = {\n\t-- IDK what the fuck you guys do for your ESP, but you can make these available. IDK?\n\t{\"Chest ESP\", OCGUI.PhantomBuffs.Global, \"Main\"},\n\t--{\"Survey ESP\", OCGUI.PhantomBuffs.Global, \"Main\"},\n\t{\"Carrot ESP\", OCGUI.PhantomBuffs.Global, \"Main\"},\n\t{\"Chem Raise\", OCGUI.PhantomBuffs.Chemist, \"Combat\"},\n\t{\"Vigilance\", OCGUI.PhantomBuffs.Thief, \"Thief\"},\n\t{\"Steal\", OCGUI.PhantomBuffs.Thief, \"Thief\"},\n\t{\"Pilfer\", OCGUI.PhantomBuffs.Thief, \"Thief\"},\n\t{\"Heal\", OCGUI.PhantomBuffs.Knight, \"Knight\"},\n\t{\"Pray\", OCGUI.PhantomBuffs.Knight, \"Knight\"},\n\t{\"Pledge\", OCGUI.PhantomBuffs.Knight, \"Knight\"},\n\t{\"Heal\", OCGUI.PhantomBuffs.Knight, \"Knight\"},\n\t{\"Counterstance\", OCGUI.PhantomBuffs.Monk, \"Monk\"},\n\t{\"Counter\", OCGUI.PhantomBuffs.Monk, \"Monk\"},\n\t{\"Kick\", OCGUI.PhantomBuffs.Monk, \"Monk\"},\n\t{\"Chakra\", OCGUI.PhantomBuffs.Monk, \"Monk\"},\n\t{\"Hero's Rime\", OCGUI.PhantomBuffs.Bard, \"Bard\"},\n\t{\"Mighty March\", OCGUI.PhantomBuffs.Bard, \"Bard\"},\n\t{\"Aria\", OCGUI.PhantomBuffs.Bard, \"Bard\"},\n\t{\"Cannons\", OCGUI.PhantomBuffs.Cannoneer, \"Combat\"},\n\t{\"Zeninage\", OCGUI.PhantomBuffs.Samurai, \"Samurai\"},\n\t{\"Iainuki\", OCGUI.PhantomBuffs.Samurai, \"Samurai\"},\n\t{\"Deadly Blow\", OCGUI.PhantomBuffs.Berserker, \"Combat\"},\n\t{\"Mage Masher\", OCGUI.PhantomBuffs.TimeMage, \"Time Mage\"},\n\t{\"Quick\", OCGUI.PhantomBuffs.TimeMage, \"Time Mage\"},\n\t{\"Comet\", OCGUI.PhantomBuffs.TimeMage, \"Time Mage\"},\n\t{\"Predict\", OCGUI.PhantomBuffs.Oracle, \"Combat\"},\n\t{\"Battle Bell\", OCGUI.PhantomBuffs.Geomancer, \"Geomancer\"},\n\t{\"Suspend\", OCGUI.PhantomBuffs.Geomancer, \"Geomancer\"},\n\t{\"Ringing Respite\", OCGUI.PhantomBuffs.Geomancer, \"Geomancer\"},\n\t{\"Quickstep\", OCGUI.PhantomBuffs.Dancer, \"Dancer\"},\n\t{\"Dance\", OCGUI.PhantomBuffs.Dancer, \"Dancer\"},\n\t{\"Mystic Skills\", OCGUI.PhantomBuffs.MysticKnight, \"Combat\"},\n\t{\"Shuriken\", OCGUI.PhantomBuffs.Ninja, \"Ninja\"},\n\t{\"Scrolls\", OCGUI.PhantomBuffs.Ninja, \"Ninja\"},\n\t{\"Smoke\", OCGUI.PhantomBuffs.Ninja, \"Ninja\"},\n\t{\"GLD Skills\", OCGUI.PhantomBuffs.Gladiator, \"Combat\"},\n\t{\"WHM Attacks\", OCGUI.PhantomBuffs.WhiteMage, \"White Mage\"},\n\t{\"WHM Heals\", OCGUI.PhantomBuffs.WhiteMage, \"White Mage\"},\n\t{\"WHM Raise\", OCGUI.PhantomBuffs.WhiteMage, \"White Mage\"},\n\t{\"Summons\", OCGUI.PhantomBuffs.Summoner, \"Combat\"},\n\t{\"Aim\", OCGUI.PhantomBuffs.Ranger, \"Combat\"},\n\t{\"Jump\", OCGUI.PhantomBuffs.Dragoon, \"Dragoon\"},\n\t{\"Lance\", OCGUI.PhantomBuffs.Dragoon, \"Dragoon\"},\n\t{\"Libra\", OCGUI.PhantomBuffs.RedMage, \"Red Mage\"},\n\t{\"RDM Skills\", OCGUI.PhantomBuffs.RedMage, \"Red Mage\"},\n\t{\"BLU Skills\", OCGUI.PhantomBuffs.BlueMage, \"Combat\"},\n\t{\"Drain Touch\", OCGUI.PhantomBuffs.Necromancer, \"Necromancer\"},\n\t{\"Necro Skills\", OCGUI.PhantomBuffs.Necromancer, \"Necromancer\"},\n\t{\"BLM Skills\", OCGUI.PhantomBuffs.BlackMage, \"Combat\"},\n}\n\nfor _, toggle in ipairs(builtinToggles) do\n\tOCGUI.AddToggle(toggle[1], {phantom = toggle[2], tab = toggle[3]})\nend\n\n--[[\nOCGUI.AddListWindow(\n\t\"StealBlacklist\",\n\t{\n\t\ttitle = \"Steal Blacklist Menu\",\n\t\tbuttonLabel = \"Steal Blacklist\",\n\t\tkey = \"StealBlacklistTable\",\n\t\thelp = \"First select a target to blacklist\\nThen press the Add Target button\",\n\t\temptyText = \"Go add some enemies to your blacklist!\"\n\t}\n)\nOCGUI.AddListWindow(\n\t\"StunBlacklist\",\n\t{\n\t\ttitle = \"Stun Blacklist Menu\",\n\t\tbuttonLabel = \"Stun Blacklist\",\n\t\tkey = \"StunBlacklistTable\",\n\t\tsameline = true,\n\t\thelp = \"First select a target to blacklist\\nThen press the Add Target button\",\n\t\temptyText = \"Go add some enemies to your blacklist!\"\n\t}\n)\n\nOCGUI.AddListWindow(\n\t\"UndeadPriority\",\n\t{\n\t\ttitle = \"Undead Priority Menu\",\n\t\tbuttonLabel = \"Undead Priority\",\n\t\tkey = \"UndeadPriorityTable\",\n\t\thelp = \"First select a target to priority\\nThen press the Add Target button\",\n\t\temptyText = \"Go add some enemies to your priority list!\"\n\t}\n)\n]]--\n\nOCGUI.builtinsRegistered = true\nOCGUI.SaveSettings()\nself.used = true\n",
+						actionLua = "-- The stock Occult Crescent toggles and blacklist windows. Nothing in here is\n-- special: it is the same public API any other reaction uses to hook in.\n-- Runs once, guarded by the reaction condition:\n--   return OCGUI ~= nil and OCGUI.init == true and OCGUI.builtinsRegistered ~= true\n\n-- name, phantom job buff id, settings window tab.\n-- The tab is just a label: leave it off and the toggle lands on \"Main\", which\n-- is also where anything a third party adds without a tab ends up.\n-- OCGUI.PhantomBuffs returns a table of the buff IDs. You can also just pass the buff ID if you want.\n\nlocal builtinToggles = {\n\t-- IDK what the fuck you guys do for your ESP, but you can make these available. IDK?\n\t{\"Chest ESP\", OCGUI.PhantomBuffs.Global, \"Main\"},\n\t--{\"Survey ESP\", OCGUI.PhantomBuffs.Global, \"Main\"},\n\t{\"Carrot ESP\", OCGUI.PhantomBuffs.Global, \"Main\"},\n\t{\"Chem Raise\", OCGUI.PhantomBuffs.Chemist, \"Combat\"},\n\t{\"Vigilance\", OCGUI.PhantomBuffs.Thief, \"Thief\"},\n\t{\"Steal\", OCGUI.PhantomBuffs.Thief, \"Thief\"},\n\t{\"Pilfer\", OCGUI.PhantomBuffs.Thief, \"Thief\"},\n\t{\"Heal\", OCGUI.PhantomBuffs.Knight, \"Knight\"},\n\t{\"Pray\", OCGUI.PhantomBuffs.Knight, \"Knight\"},\n\t{\"Pledge\", OCGUI.PhantomBuffs.Knight, \"Knight\"},\n\t{\"Heal\", OCGUI.PhantomBuffs.Knight, \"Knight\"},\n\t{\"Counterstance\", OCGUI.PhantomBuffs.Monk, \"Monk\"},\n\t{\"Counter\", OCGUI.PhantomBuffs.Monk, \"Monk\"},\n\t{\"Kick\", OCGUI.PhantomBuffs.Monk, \"Monk\"},\n\t{\"Chakra\", OCGUI.PhantomBuffs.Monk, \"Monk\"},\n\t{\"Hero's Rime\", OCGUI.PhantomBuffs.Bard, \"Bard\"},\n\t{\"Mighty March\", OCGUI.PhantomBuffs.Bard, \"Bard\"},\n\t{\"Aria\", OCGUI.PhantomBuffs.Bard, \"Bard\"},\n\t{\"Cannons\", OCGUI.PhantomBuffs.Cannoneer, \"Combat\"},\n\t{\"Zeninage\", OCGUI.PhantomBuffs.Samurai, \"Samurai\"},\n\t{\"Iainuki\", OCGUI.PhantomBuffs.Samurai, \"Samurai\"},\n\t{\"Deadly Blow\", OCGUI.PhantomBuffs.Berserker, \"Combat\"},\n\t{\"Mage Masher\", OCGUI.PhantomBuffs.TimeMage, \"Time Mage\"},\n\t{\"Quick\", OCGUI.PhantomBuffs.TimeMage, \"Time Mage\"},\n\t{\"Comet\", OCGUI.PhantomBuffs.TimeMage, \"Time Mage\"},\n\t{\"Predict\", OCGUI.PhantomBuffs.Oracle, \"Combat\"},\n\t{\"Battle Bell\", OCGUI.PhantomBuffs.Geomancer, \"Geomancer\"},\n\t{\"Suspend\", OCGUI.PhantomBuffs.Geomancer, \"Geomancer\"},\n\t{\"Ringing Respite\", OCGUI.PhantomBuffs.Geomancer, \"Geomancer\"},\n\t{\"Quickstep\", OCGUI.PhantomBuffs.Dancer, \"Dancer\"},\n\t{\"Dance\", OCGUI.PhantomBuffs.Dancer, \"Dancer\"},\n\t{\"Mesmerize\", OCGUI.PhantomBuffs.Dancer, \"Dancer\"},\n\t{\"Mystic Skills\", OCGUI.PhantomBuffs.MysticKnight, \"Combat\"},\n\t{\"Shuriken\", OCGUI.PhantomBuffs.Ninja, \"Ninja\"},\n\t{\"Scrolls\", OCGUI.PhantomBuffs.Ninja, \"Ninja\"},\n\t{\"Smoke\", OCGUI.PhantomBuffs.Ninja, \"Ninja\"},\n\t{\"GLD Skills\", OCGUI.PhantomBuffs.Gladiator, \"Combat\"},\n\t{\"WHM Attacks\", OCGUI.PhantomBuffs.WhiteMage, \"White Mage\"},\n\t{\"WHM Heals\", OCGUI.PhantomBuffs.WhiteMage, \"White Mage\"},\n\t{\"WHM Raise\", OCGUI.PhantomBuffs.WhiteMage, \"White Mage\"},\n\t{\"Summons\", OCGUI.PhantomBuffs.Summoner, \"Combat\"},\n\t{\"Aim\", OCGUI.PhantomBuffs.Ranger, \"Combat\"},\n\t{\"Jump\", OCGUI.PhantomBuffs.Dragoon, \"Dragoon\"},\n\t{\"Lance\", OCGUI.PhantomBuffs.Dragoon, \"Dragoon\"},\n\t{\"Libra\", OCGUI.PhantomBuffs.RedMage, \"Red Mage\"},\n\t{\"RDM Skills\", OCGUI.PhantomBuffs.RedMage, \"Red Mage\"},\n\t{\"BLU Skills\", OCGUI.PhantomBuffs.BlueMage, \"Combat\"},\n\t{\"Drain Touch\", OCGUI.PhantomBuffs.Necromancer, \"Necromancer\"},\n\t{\"Necro Skills\", OCGUI.PhantomBuffs.Necromancer, \"Necromancer\"},\n\t{\"BLM Skills\", OCGUI.PhantomBuffs.BlackMage, \"Combat\"},\n}\n\nfor _, toggle in ipairs(builtinToggles) do\n\tOCGUI.AddToggle(toggle[1], {phantom = toggle[2], tab = toggle[3]})\nend\n\n--[[\nOCGUI.AddListWindow(\n\t\"StealBlacklist\",\n\t{\n\t\ttitle = \"Steal Blacklist Menu\",\n\t\tbuttonLabel = \"Steal Blacklist\",\n\t\tkey = \"StealBlacklistTable\",\n\t\thelp = \"First select a target to blacklist\\nThen press the Add Target button\",\n\t\temptyText = \"Go add some enemies to your blacklist!\"\n\t}\n)\nOCGUI.AddListWindow(\n\t\"StunBlacklist\",\n\t{\n\t\ttitle = \"Stun Blacklist Menu\",\n\t\tbuttonLabel = \"Stun Blacklist\",\n\t\tkey = \"StunBlacklistTable\",\n\t\tsameline = true,\n\t\thelp = \"First select a target to blacklist\\nThen press the Add Target button\",\n\t\temptyText = \"Go add some enemies to your blacklist!\"\n\t}\n)\n\nOCGUI.AddListWindow(\n\t\"UndeadPriority\",\n\t{\n\t\ttitle = \"Undead Priority Menu\",\n\t\tbuttonLabel = \"Undead Priority\",\n\t\tkey = \"UndeadPriorityTable\",\n\t\thelp = \"First select a target to priority\\nThen press the Add Target button\",\n\t\temptyText = \"Go add some enemies to your priority list!\"\n\t}\n)\n]]--\n\nOCGUI.builtinsRegistered = true\nOCGUI.SaveSettings()\nself.used = true\n",
 						conditions = 
 						{
 							
@@ -18255,7 +18475,7 @@ local tbl =
 					data = 
 					{
 						aType = "Lua",
-						actionLua = "local id = eventArgs.entityID\nlocal e = TensorCore.mGetEntity(id)\n\nlocal gaze = {\n    id          = id,\n    addedAt     = Now(),\n    channelTime = (eventArgs.channelTimeMax + .25 ) * 1000,\n    pos         = e.pos,\n}\n\nif data.gaze1 == nil then\n    data.gaze1 = gaze\nelseif data.gaze2 == nil then\n    data.gaze2 = gaze\nelseif data.gaze1.addedAt <= data.gaze2.addedAt then\n    data.gaze1 = gaze\nelse\n    data.gaze2 = gaze\nend\n\nself.used = true",
+						actionLua = "local now = Now()\nlocal id, spell = eventArgs.entityID, eventArgs.spellID\nlocal entity = TensorCore.mGetEntity(id)\nif entity == nil then\n    self.used = true\n    return\nend\n\nlocal state = data.occultGaze\nif state == nil then\n    state = {entries = {}, bearings = {}, serial = 0, tracked = 0, active = 0, status = \"Waiting\"}\n    data.occultGaze = state\nend\n\n-- The channel event drives detection. A matching AOE only improves its timestamp.\nlocal startedAt, timingSource = now, \"Channel execution\"\nlocal aoes = Argus.getCurrentAOEs()\nfor i = 1, #aoes do\n    local aoe = aoes[i]\n    if aoe.entityID == id and aoe.aoeID == spell then\n        startedAt, timingSource = aoe.startTime, \"AOE timestamp\"\n        break\n    end\nend\n\nlocal finishAt = startedAt + eventArgs.channelTimeMax * 1000\nif now < finishAt + 250 then\n    state.serial = state.serial + 1\n    local pos = entity.pos\n    state.entries[state.serial] = {\n        id = id, spell = spell, name = entity.name,\n        pos = {x = pos.x, y = pos.y, z = pos.z},\n        lockAt = finishAt - 500, finishAt = finishAt, releaseAt = finishAt + 250,\n        timingSource = timingSource,\n    }\nend\n\nself.used = true",
 						conditions = 
 						{
 							
@@ -18275,6 +18495,7 @@ local tbl =
 							},
 						},
 						gVar = "ACR_RikuWAR3_CD",
+						name = "Track Gaze Cast",
 						uuid = "2be71a66-6f6f-9645-991c-6b5ef5206778",
 						version = 2.1,
 					},
@@ -18304,6 +18525,7 @@ local tbl =
 					data = 
 					{
 						category = "Event",
+						conditionLua = "local id = eventArgs.aoeID\nreturn id == 47152 or id == 47148 or id == 47191 or id == 41792 or id == 41793",
 						dequeueIfLuaFalse = true,
 						eventArgOptionType = 3,
 						eventArgType = 2,
@@ -18355,21 +18577,9 @@ local tbl =
 					data = 
 					{
 						aType = "Lua",
-						actionLua = "local g1, g2 = data.gaze1, data.gaze2\n\nif g1 ~= nil and TimeSince(g1.addedAt) >= g1.channelTime then\n    data.gaze1, g1 = nil, nil\nend\nif g2 ~= nil and TimeSince(g2.addedAt) >= g2.channelTime then\n    data.gaze2, g2 = nil, nil\nend\n\nif g1 == nil and g2 == nil then\n    -- nothing live -- release the lock, but only if we were the one holding it\n    if data.gazeLocked then\n        TensorCore.API.TensorACR.toggleLockFace(false)\n        data.gazeLocked = nil\n    end\nelse\n    local h\n    local p = TensorCore.mGetPlayer()\n   \n\n    if g1 ~= nil and g2 ~= nil then\n        h = TensorCore.Avoidance.getHeadingBetweenPos(p.pos, TensorCore.mGetEntity(g1.id).pos, TensorCore.mGetEntity(g2.id).pos)\n    elseif g1 ~= nil then\n        h = TensorCore.getHeadingToTarget(p.pos, TensorCore.mGetEntity(g1.id).pos)\n    elseif g2 ~= nil then\n        h = TensorCore.getHeadingToTarget(p.pos, TensorCore.mGetEntity(g2.id).pos)\n\tend\n\n    h = h + math.pi\n    TensorCore.API.TensorACR.setLockFaceHeading(h)\n\n    if not data.gazeLocked then\n        TensorCore.API.TensorACR.toggleLockFace(true)\n        data.gazeLocked = true\n    end\nend\n\nself.used = true",
-						conditions = 
-						{
-							
-							{
-								"82688da5-fbc1-d9ce-8558-f22096750a4b",
-								true,
-							},
-							
-							{
-								"c466a5b4-da07-b94c-8d31-302e253a99d0",
-								true,
-							},
-						},
+						actionLua = "local now = Now()\n-- This module-wide watchdog survives replacement of pull-scoped data.\n-- Only its lock deadline is shared across pulls; casts remain in data.occultGaze.\nif OccultGazeFaceWatchdog == nil then\n    OccultGazeFaceWatchdog = {}\nend\nlocal guard = OccultGazeFaceWatchdog\nlocal state = data.occultGaze\n\nif guard.releaseAt ~= nil and now >= guard.releaseAt then\n    TensorCore.API.TensorACR.toggleLockFace(false)\n    TensorCore.API.TensorACR.setHardLockFace(false)\n    guard.releaseAt = nil\n    if state ~= nil then\n        for key in pairs(state.entries) do state.entries[key] = nil end\n        state.tracked, state.active, state.status = 0, 0, \"3s lock limit reached\"\n    end\n    self.used = true\n    return\nend\n\n-- Release a lock left by the previous two-slot implementation once on migration.\nif data.gazeLocked then\n    TensorCore.API.TensorACR.toggleLockFace(false)\n    TensorCore.API.TensorACR.setHardLockFace(false)\n    data.gazeLocked = nil\nend\n\nif state == nil then\n    self.used = true\n    return\nend\n\nlocal player = TensorCore.mGetPlayer()\nlocal onMap = player.localmapid == 1252 or player.localmapid == 1346\nlocal bearings = state.bearings\nlocal tracked, active = 0, 0\nlocal tau = 2 * math.pi\n\nfor key, gaze in pairs(state.entries) do\n    if now >= gaze.releaseAt then\n        state.entries[key] = nil\n    else\n        tracked = tracked + 1\n        if onMap and now >= gaze.lockAt then\n            local entity = TensorCore.mGetEntity(gaze.id)\n            local pos = entity ~= nil and entity.pos or gaze.pos\n            active = active + 1\n            bearings[active] = TensorCore.getHeadingToTarget(player.pos, pos) % tau\n        end\n    end\nend\nfor i = #bearings, active + 1, -1 do bearings[i] = nil end\nstate.tracked, state.active = tracked, active\n\nif active == 0 then\n    if guard.releaseAt ~= nil then\n        TensorCore.API.TensorACR.toggleLockFace(false)\n        TensorCore.API.TensorACR.setHardLockFace(false)\n        guard.releaseAt = nil\n    end\n    state.status = tracked > 0 and \"Waiting for final 0.5s\" or \"Waiting for channels\"\n    self.used = true\n    return\nend\n\n-- Only activate or update the facing lock while the ACR is active.\nif not ACR.IsActive() then\n    state.status = \"ACR inactive\"\n    self.used = true\n    return\nend\n\n-- Midpoint of the largest source-free angular gap maximizes the minimum\n-- angular distance to every active gaze. This also handles the 0/2*pi seam.\ntable.sort(bearings)\nlocal largestGap, heading = -1, 0\nfor i = 1, active do\n    local nextBearing = i < active and bearings[i + 1] or bearings[1] + tau\n    local gap = nextBearing - bearings[i]\n    if gap > largestGap then\n        largestGap = gap\n        heading = (bearings[i] + gap / 2) % tau\n    end\nend\nstate.clearance = largestGap / 2\nstate.status = \"Lock Face active\"\nTensorCore.API.TensorACR.setLockFaceHeading(heading)\nTensorCore.API.TensorACR.setHardLockFace(true)\nTensorCore.API.TensorACR.toggleLockFace(true)\nif guard.releaseAt == nil then guard.releaseAt = now + 3000 end\n\nself.used = true",
 						gVar = "ACR_RikuWAR3_CD",
+						name = "Resolve Gazes and 3s Watchdog",
 						uuid = "5e58978f-57b2-7b38-8327-6269b5b4be39",
 						version = 2.1,
 					},
@@ -18377,34 +18587,6 @@ local tbl =
 			},
 			conditions = 
 			{
-				
-				{
-					data = 
-					{
-						category = "Self",
-						conditionType = 12,
-						dequeueIfLuaFalse = true,
-						localMapIDList = 
-						{
-							1252,
-							1346,
-						},
-						name = "Occult Crescent",
-						uuid = "82688da5-fbc1-d9ce-8558-f22096750a4b",
-						version = 3,
-					},
-				},
-				
-				{
-					data = 
-					{
-						category = "Lua",
-						conditionLua = "return ACR.IsActive()",
-						name = "Bot Running",
-						uuid = "c466a5b4-da07-b94c-8d31-302e253a99d0",
-						version = 3,
-					},
-				},
 			},
 			displayPath = "Both Zones/Misc",
 			eventType = 12,
@@ -18425,7 +18607,7 @@ local tbl =
 					data = 
 					{
 						aType = "Lua",
-						actionLua = "-- Gaze Tracker display  (companion to the channel-event tracker)\n-- Reads the shared globals: data.gaze1 / data.gaze2\nlocal GUI_FLAGS = 97\n\n-- ── tuning ──────────────────────────────────────────────────────────\nlocal WARN_MS   = 2000    -- remaining <= this -> yellow\nlocal DANGER_MS = 750     -- remaining <= this -> red\n-- ────────────────────────────────────────────────────────────────────\n\nif data.gazeAutoClear == nil then data.gazeAutoClear = true end\n\nlocal function fmtPos(p)\n    if p == nil then return \"n/a\" end\n    return string.format(\"%.1f, %.1f, %.1f\", p.x or 0, p.y or 0, p.z or 0)\nend\n\n-- entity may have despawned since it was captured, so guard the lookup\nlocal function liveEntity(id)\n    local ok, e = pcall(TensorCore.mGetEntity, id)\n    if ok then return e end\n    return nil\nend\n\nlocal function drawSlot(label, g)\n    GUI:TextColored(0.55, 0.55, 0.55, 1.0, label)\n\n    if g == nil then\n        GUI:Text(\"   -- empty --\")\n        return nil\n    end\n\n    local remaining = (g.addedAt + g.channelTime) - Now()\n    if remaining < 0 then remaining = 0 end\n\n    local r, gr, b = 0.3, 1.0, 0.4\n    if remaining <= DANGER_MS then\n        r, gr, b = 1.0, 0.25, 0.25\n    elseif remaining <= WARN_MS then\n        r, gr, b = 1.0, 0.85, 0.2\n    end\n\n    local e    = liveEntity(g.id)\n    local name = (e and e.name) or \"?\"\n\n    GUI:Text(string.format(\"   %s  (id %d)\", tostring(name), g.id))\n    GUI:TextColored(r, gr, b, 1.0,\n        string.format(\"   %.2fs left  /  %.2fs total\",\n            remaining / 1000, g.channelTime / 1000))\n    GUI:Text(\"   spawn pos: \" .. fmtPos(g.pos))\n    if e and e.pos then\n        GUI:Text(\"   live  pos: \" .. fmtPos(e.pos))\n    else\n        GUI:TextColored(0.8, 0.5, 0.5, 1.0, \"   live  pos: entity gone\")\n    end\n\n    return remaining\nend\n\nGUI:Begin(\"GazeTracker#Cherry\", true, GUI_FLAGS)\n\nGUI:SetWindowFontSize(1.25)\nGUI:TextColored(0, 1, 1, 1.0, \"Gaze Tracker\")\nGUI:SetWindowFontSize(1.0)\n\nlocal rem1 = drawSlot(\"Gaze 1\", data.gaze1)\nGUI:Separator()\nlocal rem2 = drawSlot(\"Gaze 2\", data.gaze2)\nGUI:Separator()\n\ndata.gazeAutoClear = GUI:Checkbox(\"Auto-clear expired\", data.gazeAutoClear)\nif GUI:Button(\"Clear both\") then\n    data.gaze1 = nil\n    data.gaze2 = nil\nend\n\nif data.gazeAutoClear then\n    if rem1 ~= nil and rem1 <= 0 then data.gaze1 = nil end\n    if rem2 ~= nil and rem2 <= 0 then data.gaze2 = nil end\nend\n\nGUI:End()\nself.used = true",
+						actionLua = "local state = data.occultGaze\nlocal now = Now()\nif state == nil then\n    self.used = true\n    return\nend\nlocal visible = false\nfor _, gaze in pairs(state.entries) do\n    if now < gaze.releaseAt then\n        visible = true\n        break\n    end\nend\nif not visible then\n    self.used = true\n    return\nend\n\nGUI:Begin(\"GazeTracker#Cherry\", true, 97)\nGUI:Text(\"Occult Gaze Tracker\")\nGUI:Text(state.status)\nGUI:Text(string.format(\"Tracked: %d | In lock window: %d\", state.tracked, state.active))\nif state.active > 0 and state.clearance ~= nil then\n    GUI:Text(string.format(\"Angular clearance: %.1f degrees\", state.clearance * 180 / math.pi))\nend\nfor _, gaze in pairs(state.entries) do\n    if now < gaze.releaseAt then\n        GUI:Separator()\n        GUI:Text(string.format(\"%s | Cast %d | Source %d\", gaze.name, gaze.spell, gaze.id))\n        GUI:Text(string.format(\"Cast end: %.2fs | Release: %.2fs\",\n            (gaze.finishAt - now) / 1000, (gaze.releaseAt - now) / 1000))\n        GUI:Text(now < gaze.lockAt and \"Pending\" or \"In lock window\")\n        GUI:Text(gaze.timingSource)\n    end\nend\nif OccultGazeFaceWatchdog ~= nil and OccultGazeFaceWatchdog.releaseAt ~= nil then\n    GUI:Separator()\n    GUI:Text(string.format(\"3s lock limit: %.2fs left\",\n        math.max(0, OccultGazeFaceWatchdog.releaseAt - now) / 1000))\nend\nGUI:End()\nself.used = true",
 						conditions = 
 						{
 							
@@ -18435,6 +18617,7 @@ local tbl =
 							},
 						},
 						gVar = "ACR_RikuWAR3_CD",
+						name = "Show Gaze Registry",
 						uuid = "dc89f476-dba2-4fde-9e93-74c9f1654c5c",
 						version = 2.1,
 					},
@@ -18461,6 +18644,7 @@ local tbl =
 				},
 			},
 			displayPath = "Both Zones/Misc",
+			enabled = false,
 			eventType = 13,
 			name = "[Extra] Gaze Display",
 			uuid = "ccc078bf-d8c3-16bf-a777-ce9c90a5be43",
@@ -18535,7 +18719,7 @@ local tbl =
 					data = 
 					{
 						aType = "Lua",
-						actionLua = "local green,yellow,red,blue = 1677786914,1677787134,1677721855,1694449152\ndata.dedoTargetNames = data.dedoTargetNames or {\n-- Add names or contentid you want to track here\n-- after modifying the table you have to trigger onwipe under Debug tab \n-- or reload lua for it to reflect\n\n-- the value can either be a color or a table if you want to force to show invisible ents\n\n    [\"treasure coffer\"] = green,\n    [\"survey point\"] = yellow,\n    [\"2010139\"] = {color = red, forceVisible = true}, \n   -- [\"Random Test Name\"] = blue,\n    \n    \n-- if you want other colors than those 4 you can just put in a u32 color value\n-- color codes can be found in Anyone's Dev Monitor > Tools & Debugging Helper > Color Picker \n-- its the U32 Value you want.\n\n}\n\ndata.dedoArrowEnts = data.dedoArrowEnts or {}\ndata.dedoArrowTime = Now()\nfor k in pairs(data.dedoArrowEnts) do\n    data.dedoArrowEnts[k] = nil\nend\n\nfor id, ent in pairs(TensorCore.entityList(\"\")) do\n    local lowerName = string.lower(ent.name)\n    local targetConfig = data.dedoTargetNames[lowerName] or data.dedoTargetNames[tostring(ent.contentid)]\n    \n    if targetConfig then\n        local color, forceVisible\n        if type(targetConfig) == \"table\" then\n            color = targetConfig.color\n            forceVisible = targetConfig.forceVisible or false\n        else\n            color = targetConfig\n            forceVisible = false\n        end\n        \n        local dist = TensorCore.getDistance2d(TensorCore.mGetPlayer().pos, ent.pos)\n        local isVisible = Argus.isEntityVisible(ent)\n        \n        if dist > 5 and (isVisible or forceVisible) then\n            data.dedoArrowEnts[id] = {name = ent.name,pos = ent.pos,color = color,dist = dist,}\n        end\n    end\nend\n\nself.used = true",
+						actionLua = "local green,yellow,red,blue = 1677786914,1677787134,1677721855,1694449152\nif data.dedoTargetNames == nil or data.dedoTargetNamesVersion ~= 2 then\ndata.dedoTargetNamesVersion = 2\ndata.dedoTargetNames = {\n-- Add names or contentid you want to track here\n-- after modifying the table you have to bump dedoTargetNamesVersion, trigger onwipe under Debug tab \n-- or reload lua for it to reflect\n\n-- the value can either be a color or a table if you want to force to show invisible ents\n-- toggle = \"Name\" hides the entry while that Occult GUI toggle is off; it always shows if the toggle is missing\n\n    [\"treasure coffer\"] = {color = green, toggle = \"Chest ESP\"},\n    [\"survey point\"] = yellow,\n    [\"2010139\"] = {color = red, forceVisible = true, toggle = \"Carrot ESP\"}, \n   -- [\"Random Test Name\"] = blue,\n    \n    \n-- if you want other colors than those 4 you can just put in a u32 color value\n-- color codes can be found in Anyone's Dev Monitor > Tools & Debugging Helper > Color Picker \n-- its the U32 Value you want.\n\n}\nend\n\ndata.dedoArrowEnts = data.dedoArrowEnts or {}\ndata.dedoArrowTime = Now()\nfor k in pairs(data.dedoArrowEnts) do\n    data.dedoArrowEnts[k] = nil\nend\n\nfor id, ent in pairs(TensorCore.entityList(\"\")) do\n    local lowerName = string.lower(ent.name)\n    local targetConfig = data.dedoTargetNames[lowerName] or data.dedoTargetNames[tostring(ent.contentid)]\n    \n    if targetConfig then\n        local color, forceVisible, toggle\n        if type(targetConfig) == \"table\" then\n            color = targetConfig.color\n            forceVisible = targetConfig.forceVisible or false\n            toggle = targetConfig.toggle\n        else\n            color = targetConfig\n            forceVisible = false\n        end\n        \n        if toggle == nil or OCGUI == nil or OCGUI.GetToggle(toggle) ~= false then\n            local dist = TensorCore.getDistance2d(TensorCore.mGetPlayer().pos, ent.pos)\n            local isVisible = Argus.isEntityVisible(ent)\n            \n            if dist > 5 and (isVisible or forceVisible) then\n                data.dedoArrowEnts[id] = {name = ent.name,pos = ent.pos,color = color,dist = dist,}\n            end\n        end\n    end\nend\n\nself.used = true",
 						conditions = 
 						{
 							
@@ -19654,6 +19838,149 @@ local tbl =
 					data = 
 					{
 						aType = "Lua",
+						actionLua = "data.ocGarulaRushingRumbleRampage = true\nself.used=true",
+						conditions = 
+						{
+							
+							{
+								"3d713919-4904-c97e-bb72-5fba1cc7d8d1",
+								true,
+							},
+							
+							{
+								"831587ec-aa31-c05d-9716-7138cd1f2de9",
+								true,
+							},
+							
+							{
+								"31ab17ca-1766-b858-8c32-5e1ede7eab12",
+								true,
+							},
+						},
+						gVar = "ACR_TensorWeeb3_CD",
+						name = "Record Rushing Rumble Rampage",
+						uuid = "cfc2248e-d420-e105-be82-c70775882def",
+						version = 2.1,
+					},
+				},
+				
+				{
+					data = 
+					{
+						aType = "Lua",
+						actionLua = "local pi = math.pi\nlocal back = pi\nlocal left = pi / 2\nlocal right = -pi / 2\n\nlocal coneAngle = 45\nlocal coneRad = coneAngle * (pi / 180)\nlocal coneLength = 70\nlocal circleRadius = 30\nlocal birdHitRadius = 6\n\nlocal drawDuration = 10000\n\nlocal function normalizeHeading(heading)\n    return ((heading + pi) % (2 * pi)) - pi\nend\n\nlocal neoGarulaPos\nfor _, foundEntity in pairs(TensorCore.entityList(\"contentid=13638,attackable\")) do\n\tneoGarulaPos = foundEntity.pos\n\tbreak\nend\n\nlocal chatterbirdEnt = TensorCore.mGetEntity(data.ocGarulaMarkerBirdEntID)\nlocal chatterbirdPos = chatterbirdEnt.pos\n\nlocal garulaEndPoint = TensorCore.getPosInDirection(chatterbirdPos, chatterbirdPos.h, birdHitRadius)\ndata.ocGarulaPrevEndPoint = garulaEndPoint\n\nlocal garulaToEndPointHeading = TensorCore.getHeadingToTarget(neoGarulaPos, garulaEndPoint)\n\nlocal directionOffsets = { 0, pi, pi / 2, -pi / 2 }\nif data.ocGarulaIntercardLightning then\n    for i = 1, #directionOffsets do\n        directionOffsets[i] = directionOffsets[i] - (pi / 4)\n    end\nend\n\nlocal moogleDrawer = TensorCore.getMoogleDrawer()\nfor _, offset in ipairs(directionOffsets) do\n    local coneHeading = normalizeHeading(garulaToEndPointHeading + offset)\n    moogleDrawer:addTimedCone(drawDuration, garulaEndPoint.x, garulaEndPoint.y, garulaEndPoint.z, coneLength, coneRad, coneHeading)\nend\nmoogleDrawer:addTimedCircle(drawDuration,garulaEndPoint.x,garulaEndPoint.y,garulaEndPoint.z,circleRadius)\n\ndata.ocGarulaChargeCount = 1\n\nself.used=true",
+						conditions = 
+						{
+							
+							{
+								"3d713919-4904-c97e-bb72-5fba1cc7d8d1",
+								true,
+							},
+							
+							{
+								"831587ec-aa31-c05d-9716-7138cd1f2de9",
+								true,
+							},
+							
+							{
+								"a1b5af49-de07-7460-9a69-50545e276d84",
+								true,
+							},
+						},
+						gVar = "ACR_TensorWeeb3_CD",
+						name = "Draw AOE Charge 1",
+						uuid = "c4f1f772-3f43-ca0d-9b65-950c281fa28c",
+						version = 2.1,
+					},
+				},
+			},
+			conditions = 
+			{
+				
+				{
+					data = 
+					{
+						category = "Self",
+						conditionType = 8,
+						dequeueIfLuaFalse = true,
+						localmapid = 1252,
+						name = "South Horn",
+						uuid = "3d713919-4904-c97e-bb72-5fba1cc7d8d1",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						category = "Event",
+						dequeueIfLuaFalse = true,
+						eventArgOptionType = 2,
+						eventEntityContentID = 13638,
+						name = "Is Neo Garula",
+						uuid = "831587ec-aa31-c05d-9716-7138cd1f2de9",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						category = "Event",
+						dequeueIfLuaFalse = true,
+						eventArgOptionType = 3,
+						eventArgType = 2,
+						eventMarkerID = 578,
+						name = "Is Rushing Rumble (Rampage)",
+						spellIDList = 
+						{
+							41175,
+							41177,
+						},
+						uuid = "a1b5af49-de07-7460-9a69-50545e276d84",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						category = "Event",
+						dequeueIfLuaFalse = true,
+						eventArgType = 2,
+						eventMarkerID = 578,
+						eventSpellID = 41177,
+						name = "Is Rushing Rumble Rampage",
+						spellIDList = 
+						{
+							41175,
+							41177,
+						},
+						uuid = "31ab17ca-1766-b858-8c32-5e1ede7eab12",
+						version = 3,
+					},
+				},
+			},
+			displayPath = "South Horn/Critical Encounters/Neo Garula",
+			eventType = 3,
+			name = "[NeoGarula] Rushing Rumble Cast",
+			throttleTime = 250,
+			uuid = "9221989a-79a6-6bde-834c-88fc67082d1c",
+			version = 2,
+		},
+		inheritedIndex = 105,
+	},
+	
+	{
+		data = 
+		{
+			actions = 
+			{
+				
+				{
+					data = 
+					{
+						aType = "Lua",
 						actionLua = "d(\"Reset Inter\")\ndata.ocGarulaIntercardLightning = nil\nself.used=true",
 						conditions = 
 						{
@@ -19810,149 +20137,6 @@ local tbl =
 			uuid = "928ccec3-5d5d-5ed9-92a8-c334d943ae52",
 			version = 2,
 		},
-	},
-	
-	{
-		data = 
-		{
-			actions = 
-			{
-				
-				{
-					data = 
-					{
-						aType = "Lua",
-						actionLua = "data.ocGarulaRushingRumbleRampage = true\nself.used=true",
-						conditions = 
-						{
-							
-							{
-								"3d713919-4904-c97e-bb72-5fba1cc7d8d1",
-								true,
-							},
-							
-							{
-								"831587ec-aa31-c05d-9716-7138cd1f2de9",
-								true,
-							},
-							
-							{
-								"31ab17ca-1766-b858-8c32-5e1ede7eab12",
-								true,
-							},
-						},
-						gVar = "ACR_TensorWeeb3_CD",
-						name = "Record Rushing Rumble Rampage",
-						uuid = "cfc2248e-d420-e105-be82-c70775882def",
-						version = 2.1,
-					},
-				},
-				
-				{
-					data = 
-					{
-						aType = "Lua",
-						actionLua = "local pi = math.pi\nlocal back = pi\nlocal left = pi / 2\nlocal right = -pi / 2\n\nlocal coneAngle = 45\nlocal coneRad = coneAngle * (pi / 180)\nlocal coneLength = 70\nlocal circleRadius = 30\nlocal birdHitRadius = 6\n\nlocal drawDuration = 10000\n\nlocal function normalizeHeading(heading)\n    return ((heading + pi) % (2 * pi)) - pi\nend\n\nlocal neoGarulaPos\nfor _, foundEntity in pairs(TensorCore.entityList(\"contentid=13638,attackable\")) do\n\tneoGarulaPos = foundEntity.pos\n\tbreak\nend\n\nlocal chatterbirdEnt = TensorCore.mGetEntity(data.ocGarulaMarkerBirdEntID)\nlocal chatterbirdPos = chatterbirdEnt.pos\n\nlocal garulaEndPoint = TensorCore.getPosInDirection(chatterbirdPos, chatterbirdPos.h, birdHitRadius)\ndata.ocGarulaPrevEndPoint = garulaEndPoint\n\nlocal garulaToEndPointHeading = TensorCore.getHeadingToTarget(neoGarulaPos, garulaEndPoint)\n\nlocal directionOffsets = { 0, pi, pi / 2, -pi / 2 }\nif data.ocGarulaIntercardLightning then\n    for i = 1, #directionOffsets do\n        directionOffsets[i] = directionOffsets[i] - (pi / 4)\n    end\nend\n\nlocal moogleDrawer = TensorCore.getMoogleDrawer()\nfor _, offset in ipairs(directionOffsets) do\n    local coneHeading = normalizeHeading(garulaToEndPointHeading + offset)\n    moogleDrawer:addTimedCone(drawDuration, garulaEndPoint.x, garulaEndPoint.y, garulaEndPoint.z, coneLength, coneRad, coneHeading)\nend\nmoogleDrawer:addTimedCircle(drawDuration,garulaEndPoint.x,garulaEndPoint.y,garulaEndPoint.z,circleRadius)\n\ndata.ocGarulaChargeCount = 1\n\nself.used=true",
-						conditions = 
-						{
-							
-							{
-								"3d713919-4904-c97e-bb72-5fba1cc7d8d1",
-								true,
-							},
-							
-							{
-								"831587ec-aa31-c05d-9716-7138cd1f2de9",
-								true,
-							},
-							
-							{
-								"a1b5af49-de07-7460-9a69-50545e276d84",
-								true,
-							},
-						},
-						gVar = "ACR_TensorWeeb3_CD",
-						name = "Draw AOE Charge 1",
-						uuid = "c4f1f772-3f43-ca0d-9b65-950c281fa28c",
-						version = 2.1,
-					},
-				},
-			},
-			conditions = 
-			{
-				
-				{
-					data = 
-					{
-						category = "Self",
-						conditionType = 8,
-						dequeueIfLuaFalse = true,
-						localmapid = 1252,
-						name = "South Horn",
-						uuid = "3d713919-4904-c97e-bb72-5fba1cc7d8d1",
-						version = 3,
-					},
-				},
-				
-				{
-					data = 
-					{
-						category = "Event",
-						dequeueIfLuaFalse = true,
-						eventArgOptionType = 2,
-						eventEntityContentID = 13638,
-						name = "Is Neo Garula",
-						uuid = "831587ec-aa31-c05d-9716-7138cd1f2de9",
-						version = 3,
-					},
-				},
-				
-				{
-					data = 
-					{
-						category = "Event",
-						dequeueIfLuaFalse = true,
-						eventArgOptionType = 3,
-						eventArgType = 2,
-						eventMarkerID = 578,
-						name = "Is Rushing Rumble (Rampage)",
-						spellIDList = 
-						{
-							41175,
-							41177,
-						},
-						uuid = "a1b5af49-de07-7460-9a69-50545e276d84",
-						version = 3,
-					},
-				},
-				
-				{
-					data = 
-					{
-						category = "Event",
-						dequeueIfLuaFalse = true,
-						eventArgType = 2,
-						eventMarkerID = 578,
-						eventSpellID = 41177,
-						name = "Is Rushing Rumble Rampage",
-						spellIDList = 
-						{
-							41175,
-							41177,
-						},
-						uuid = "31ab17ca-1766-b858-8c32-5e1ede7eab12",
-						version = 3,
-					},
-				},
-			},
-			displayPath = "South Horn/Critical Encounters/Neo Garula",
-			eventType = 3,
-			name = "[NeoGarula] Rushing Rumble Cast",
-			throttleTime = 250,
-			uuid = "9221989a-79a6-6bde-834c-88fc67082d1c",
-			version = 2,
-		},
-		inheritedIndex = 105,
 	},
 	
 	{
@@ -20301,110 +20485,6 @@ local tbl =
 					data = 
 					{
 						aType = "Lua",
-						actionLua = "local token = data.northHornBeastTopazWaveToken or 0\nif data.northHornBeastEarlyFixedWaveToken == token then\n\tself.used = true\n\treturn\nend\n\nlocal now = Now()\nlocal timeout = ((eventArgs.duration or 2.7) + 0.35) * 1000\nlocal state = data.northHornBeastTopazRoomWave\nif not state or now - state.lastSeen > 1500 then\n\tstate = { lastSeen = now, contacts = {}, provisional = {}, committed = false }\n\tdata.northHornBeastTopazRoomWave = state\nend\nstate.lastSeen = now\nif state.committed then\n\tself.used = true\n\treturn\nend\n\nlocal column = math.max(0, math.min(3, math.floor((eventArgs.x - 218) / 10)))\nlocal row = math.max(0, math.min(3, math.floor((eventArgs.z - 332) / 10)))\nlocal centerX = 223 + (column * 10)\nlocal centerZ = 337 + (row * 10)\nlocal dx, dz = eventArgs.x - centerX, eventArgs.z - centerZ\nlocal wallDX, wallDZ = 0, 0\nif math.abs(dx) > math.abs(dz) then\n\twallDX = dx > 0 and 1 or -1\nelse\n\twallDZ = dz > 0 and 1 or -1\nend\n\nlocal key = column .. \":\" .. row\nfor _, contact in ipairs(state.contacts) do\n\tif contact.key == key then\n\t\tself.used = true\n\t\treturn\n\tend\nend\nstate.contacts[#state.contacts + 1] =\n\t{ key = key, x = column, z = row, dx = wallDX, dz = wallDZ }\n\nlocal dangerDrawer = TensorCore.getStaticFlatDrawer(2818572543)\nif #state.contacts < 3 then\n\tlocal qx = math.floor(column / 2) * 2\n\tlocal qz = math.floor(row / 2) * 2\n\tfor rz = qz, qz + 1 do\n\t\tfor cx = qx, qx + 1 do\n\t\t\tlocal x = 223 + (cx * 10)\n\t\t\tlocal z = 337 + (rz * 10)\n\t\t\tlocal uuid = dangerDrawer:addTimedCenteredRect(\n\t\t\t\tmath.max(100, timeout - 350), x, eventArgs.y + 0.02,\n\t\t\t\tz, 10, 10, 0, 350)\n\t\t\tif uuid then state.provisional[#state.provisional + 1] = uuid end\n\t\tend\n\tend\n\tself.used = true\n\treturn\nend\n\nfor _, uuid in ipairs(state.provisional) do\n\tif uuid then Argus.deleteTimedShape(uuid) end\nend\nstate.provisional = {}\n\nlocal tilings = data.northHornBeastLRoomTilings\nif not tilings then\n\ttilings = {\n\t\t{{0,4,8,1},{12,5,9,13},{2,6,10,3},{14,7,11,15}},\n\t\t{{0,4,8,9},{12,13,10,14},{1,5,2,3},{6,7,11,15}},\n\t\t{{0,4,1,2},{8,12,9,10},{5,6,3,7},{13,14,11,15}},\n\t\t{{0,4,5,6},{8,12,13,14},{1,2,3,7},{9,10,11,15}},\n\t\t{{0,1,5,9},{4,8,12,13},{2,3,7,11},{6,10,14,15}},\n\t\t{{0,1,2,6},{4,8,12,5},{9,13,14,15},{10,3,7,11}},\n\t}\n\tdata.northHornBeastLRoomTilings = tilings\nend\n\nlocal matches = {}\nfor _, tiling in ipairs(tilings) do\n\tlocal valid = true\n\tfor _, contact in ipairs(state.contacts) do\n\t\tlocal cell = (contact.z * 4) + contact.x\n\t\tlocal neighbour =\n\t\t\t((contact.z + contact.dz) * 4) + contact.x + contact.dx\n\t\tfor _, room in ipairs(tiling) do\n\t\t\tlocal containsCell, containsNeighbour = false, false\n\t\t\tfor _, roomCell in ipairs(room) do\n\t\t\t\tif roomCell == cell then containsCell = true end\n\t\t\t\tif roomCell == neighbour then containsNeighbour = true end\n\t\t\tend\n\t\t\tif containsCell and containsNeighbour then\n\t\t\t\tvalid = false\n\t\t\t\tbreak\n\t\t\tend\n\t\tend\n\t\tif not valid then break end\n\tend\n\tif valid then matches[#matches + 1] = tiling end\nend\n\nlocal cells = {}\nfor _, tiling in ipairs(matches) do\n\tfor _, contact in ipairs(state.contacts) do\n\t\tlocal cell = (contact.z * 4) + contact.x\n\t\tfor _, room in ipairs(tiling) do\n\t\t\tlocal hit = false\n\t\t\tfor _, roomCell in ipairs(room) do\n\t\t\t\tif roomCell == cell then hit = true break end\n\t\t\tend\n\t\t\tif hit then\n\t\t\t\tfor _, roomCell in ipairs(room) do cells[roomCell] = true end\n\t\t\tend\n\t\tend\n\tend\nend\nif #matches == 0 then\n\tfor _, contact in ipairs(state.contacts) do\n\t\tcells[(contact.z * 4) + contact.x] = true\n\tend\nend\n\nfor cell in pairs(cells) do\n\tlocal x = 223 + ((cell % 4) * 10)\n\tlocal z = 337 + (math.floor(cell / 4) * 10)\n\tdangerDrawer:addTimedCenteredRect(\n\t\ttimeout, x, eventArgs.y + 0.02, z, 10, 10, 0)\nend\ndata.northHornBeastCommittedCells = { token = token, cells = cells }\nstate.committed = true\nd(\"A Beast Unleashed L-room matches: \" .. tostring(#matches))\nself.used = true\n",
-						conditions = 
-						{
-							
-							{
-								"32000112-0000-4000-8000-000000000001",
-								true,
-							},
-							
-							{
-								"32000112-0000-4000-8000-000000000301",
-								true,
-							},
-						},
-						gVar = "ACR_RikuMNK3_CD",
-						name = "Draw dangerous Topaz rooms",
-						uuid = "32000112-0000-4000-8000-000000000201",
-						version = 2.1,
-					},
-				},
-				
-				{
-					data = 
-					{
-						aType = "Lua",
-						actionLua = "local drawer = TensorCore.getMoogleDrawer()\nlocal duration = eventArgs.duration or 5.7\nlocal firstTimeout = (duration + 0.3) * 1000\ndrawer:addTimedCone(\n\tfirstTimeout, eventArgs.x, eventArgs.y, eventArgs.z,\n\teventArgs.aoeLength or 45, math.pi, eventArgs.heading)\ndrawer:addTimedCone(\n\t3300, eventArgs.x, eventArgs.y, eventArgs.z,\n\teventArgs.aoeLength or 45, math.pi, eventArgs.heading + math.pi,\n\tfirstTimeout)\nd(\"A Beast Unleashed Claw/Tail\")\nself.used = true\n",
-						conditions = 
-						{
-							
-							{
-								"32000112-0000-4000-8000-000000000001",
-								true,
-							},
-							
-							{
-								"32000112-0000-4000-8000-000000000302",
-								true,
-							},
-						},
-						gVar = "ACR_RikuMNK3_CD",
-						name = "Draw Claw and Tail sequence",
-						uuid = "32000112-0000-4000-8000-000000000202",
-						version = 2.1,
-					},
-				},
-			},
-			conditions = 
-			{
-				
-				{
-					data = 
-					{
-						category = "Self",
-						conditionType = 8,
-						dequeueIfLuaFalse = true,
-						localmapid = 1346,
-						name = "North Horn",
-						uuid = "32000112-0000-4000-8000-000000000001",
-						version = 3,
-					},
-				},
-				
-				{
-					data = 
-					{
-						category = "Lua",
-						conditionLua = "return eventArgs.contentID == 14792 and eventArgs.aoeID == 48281\n",
-						dequeueIfLuaFalse = true,
-						name = "Topaz room contact AOE",
-						uuid = "32000112-0000-4000-8000-000000000301",
-						version = 3,
-					},
-				},
-				
-				{
-					data = 
-					{
-						category = "Lua",
-						conditionLua = "local id = eventArgs.aoeID\nreturn eventArgs.contentID == 14791 and (id == 48294 or id == 48295)\n",
-						dequeueIfLuaFalse = true,
-						name = "Claw or Tail AOE",
-						uuid = "32000112-0000-4000-8000-000000000302",
-						version = 3,
-					},
-				},
-			},
-			displayPath = "North Horn/Critical Encounters/A Beast Unleashed",
-			eventType = 18,
-			name = "[A Beast Unleashed] AOE Draws",
-			uuid = "32000112-0000-4000-8000-000000000999",
-			version = 2,
-		},
-	},
-	
-	{
-		data = 
-		{
-			actions = 
-			{
-				
-				{
-					data = 
-					{
-						aType = "Lua",
 						actionLua = "local token = data.northHornBeastTopazWaveToken or 0\nlocal controller = TensorCore.mGetEntity(eventArgs.entityID)\nif not controller or not controller.pos then return end\nlocal index = eventArgs.a2\nlocal vertical = math.abs(math.sin(controller.pos.h or 0)) > 0.5\nlocal tilingIndex\nif vertical then\n\ttilingIndex = index == 5 and 1 or index == 9 and 3 or index == 13 and 2 or nil\nelse\n\ttilingIndex = index == 5 and 4 or index == 9 and 5 or index == 13 and 6 or nil\nend\nif not tilingIndex then return end\n\nlocal tilings = data.northHornBeastLRoomTilings\nif not tilings then\n\ttilings = {\n\t\t{{0,4,8,1},{12,5,9,13},{2,6,10,3},{14,7,11,15}},\n\t\t{{0,4,8,9},{12,13,10,14},{1,5,2,3},{6,7,11,15}},\n\t\t{{0,4,1,2},{8,12,9,10},{5,6,3,7},{13,14,11,15}},\n\t\t{{0,4,5,6},{8,12,13,14},{1,2,3,7},{9,10,11,15}},\n\t\t{{0,1,5,9},{4,8,12,13},{2,3,7,11},{6,10,14,15}},\n\t\t{{0,1,2,6},{4,8,12,5},{9,13,14,15},{10,3,7,11}},\n\t}\n\tdata.northHornBeastLRoomTilings = tilings\nend\nlocal tiling = tilings[tilingIndex]\nlocal roomForCell = {}\nfor roomIndex, room in ipairs(tiling) do\n\tfor _, cell in ipairs(room) do roomForCell[cell] = roomIndex end\nend\n\nlocal stones = TensorCore.entityList(\"contentid=14792,maxdistance=80\")\nif not table.valid(stones) then return end\n\nlocal unsafeRooms = {}\nlocal floorY = controller.pos.y or 15\nlocal stoneCount = 0\nfor _, stone in pairs(stones) do\n\tif stone.pos and Argus.isEntityVisible(stone) then\n\t\tlocal x, z = stone.pos.x, stone.pos.z\n\t\tif x >= 218 and x <= 258 and z >= 332 and z <= 372 then\n\t\t\tstoneCount = stoneCount + 1\n\t\t\tfloorY = stone.pos.y or floorY\n\t\t\tlocal column = math.max(0, math.min(3, math.floor((x - 218) / 10)))\n\t\t\tlocal row = math.max(0, math.min(3, math.floor((z - 332) / 10)))\n\t\t\tlocal cell = (row * 4) + column\n\t\t\tlocal roomIndex = roomForCell[cell]\n\t\t\tif roomIndex then\n\t\t\t\tlocal roomCells = {}\n\t\t\t\tfor _, roomCell in ipairs(tiling[roomIndex]) do roomCells[roomCell] = true end\n\t\t\t\tlocal left = x - (218 + column * 10)\n\t\t\t\tlocal right = (228 + column * 10) - x\n\t\t\t\tlocal top = z - (332 + row * 10)\n\t\t\t\tlocal bottom = (342 + row * 10) - z\n\t\t\t\tlocal hitsWall =\n\t\t\t\t\t(left <= 4.25 and (column == 0 or not roomCells[cell - 1])) or\n\t\t\t\t\t(right <= 4.25 and (column == 3 or not roomCells[cell + 1])) or\n\t\t\t\t\t(top <= 4.25 and (row == 0 or not roomCells[cell - 4])) or\n\t\t\t\t\t(bottom <= 4.25 and (row == 3 or not roomCells[cell + 4]))\n\t\t\t\tif hitsWall then unsafeRooms[roomIndex] = true end\n\t\t\tend\n\t\tend\n\tend\nend\nif stoneCount == 0 or next(unsafeRooms) == nil then return end\n\nlocal cells = {}\nfor roomIndex in pairs(unsafeRooms) do\n\tfor _, cell in ipairs(tiling[roomIndex]) do cells[cell] = true end\nend\nfor _, uuid in ipairs(data.northHornBeastEarlyFixedDraws or {}) do\n\tif uuid then Argus.deleteTimedShape(uuid) end\nend\nlocal dangerDrawer = TensorCore.getStaticFlatDrawer(2818572543)\nlocal roomDraws = {}\nfor cell in pairs(cells) do\n\tlocal x = 223 + ((cell % 4) * 10)\n\tlocal z = 337 + (math.floor(cell / 4) * 10)\n\tlocal uuid = dangerDrawer:addTimedCenteredRect(30000, x, floorY + 0.02, z, 10, 10, 0)\n\tif uuid then roomDraws[#roomDraws + 1] = uuid end\nend\ndata.northHornBeastEarlyFixedDraws = roomDraws\ndata.northHornBeastEarlyFixedWaveToken = token\ndata.northHornBeastCommittedCells = { token = token, cells = cells }\n\nd(\"A Beast Unleashed pre-drawn rooms: tiling \" .. tostring(tilingIndex))\nself.used = true\n",
 						conditions = 
 						{
@@ -20540,6 +20620,110 @@ local tbl =
 	{
 		data = 
 		{
+			actions = 
+			{
+				
+				{
+					data = 
+					{
+						aType = "Lua",
+						actionLua = "local token = data.northHornBeastTopazWaveToken or 0\nif data.northHornBeastEarlyFixedWaveToken == token then\n\tself.used = true\n\treturn\nend\n\nlocal now = Now()\nlocal timeout = ((eventArgs.duration or 2.7) + 0.35) * 1000\nlocal state = data.northHornBeastTopazRoomWave\nif not state or now - state.lastSeen > 1500 then\n\tstate = { lastSeen = now, contacts = {}, provisional = {}, committed = false }\n\tdata.northHornBeastTopazRoomWave = state\nend\nstate.lastSeen = now\nif state.committed then\n\tself.used = true\n\treturn\nend\n\nlocal column = math.max(0, math.min(3, math.floor((eventArgs.x - 218) / 10)))\nlocal row = math.max(0, math.min(3, math.floor((eventArgs.z - 332) / 10)))\nlocal centerX = 223 + (column * 10)\nlocal centerZ = 337 + (row * 10)\nlocal dx, dz = eventArgs.x - centerX, eventArgs.z - centerZ\nlocal wallDX, wallDZ = 0, 0\nif math.abs(dx) > math.abs(dz) then\n\twallDX = dx > 0 and 1 or -1\nelse\n\twallDZ = dz > 0 and 1 or -1\nend\n\nlocal key = column .. \":\" .. row\nfor _, contact in ipairs(state.contacts) do\n\tif contact.key == key then\n\t\tself.used = true\n\t\treturn\n\tend\nend\nstate.contacts[#state.contacts + 1] =\n\t{ key = key, x = column, z = row, dx = wallDX, dz = wallDZ }\n\nlocal dangerDrawer = TensorCore.getStaticFlatDrawer(2818572543)\nif #state.contacts < 3 then\n\tlocal qx = math.floor(column / 2) * 2\n\tlocal qz = math.floor(row / 2) * 2\n\tfor rz = qz, qz + 1 do\n\t\tfor cx = qx, qx + 1 do\n\t\t\tlocal x = 223 + (cx * 10)\n\t\t\tlocal z = 337 + (rz * 10)\n\t\t\tlocal uuid = dangerDrawer:addTimedCenteredRect(\n\t\t\t\tmath.max(100, timeout - 350), x, eventArgs.y + 0.02,\n\t\t\t\tz, 10, 10, 0, 350)\n\t\t\tif uuid then state.provisional[#state.provisional + 1] = uuid end\n\t\tend\n\tend\n\tself.used = true\n\treturn\nend\n\nfor _, uuid in ipairs(state.provisional) do\n\tif uuid then Argus.deleteTimedShape(uuid) end\nend\nstate.provisional = {}\n\nlocal tilings = data.northHornBeastLRoomTilings\nif not tilings then\n\ttilings = {\n\t\t{{0,4,8,1},{12,5,9,13},{2,6,10,3},{14,7,11,15}},\n\t\t{{0,4,8,9},{12,13,10,14},{1,5,2,3},{6,7,11,15}},\n\t\t{{0,4,1,2},{8,12,9,10},{5,6,3,7},{13,14,11,15}},\n\t\t{{0,4,5,6},{8,12,13,14},{1,2,3,7},{9,10,11,15}},\n\t\t{{0,1,5,9},{4,8,12,13},{2,3,7,11},{6,10,14,15}},\n\t\t{{0,1,2,6},{4,8,12,5},{9,13,14,15},{10,3,7,11}},\n\t}\n\tdata.northHornBeastLRoomTilings = tilings\nend\n\nlocal matches = {}\nfor _, tiling in ipairs(tilings) do\n\tlocal valid = true\n\tfor _, contact in ipairs(state.contacts) do\n\t\tlocal cell = (contact.z * 4) + contact.x\n\t\tlocal neighbour =\n\t\t\t((contact.z + contact.dz) * 4) + contact.x + contact.dx\n\t\tfor _, room in ipairs(tiling) do\n\t\t\tlocal containsCell, containsNeighbour = false, false\n\t\t\tfor _, roomCell in ipairs(room) do\n\t\t\t\tif roomCell == cell then containsCell = true end\n\t\t\t\tif roomCell == neighbour then containsNeighbour = true end\n\t\t\tend\n\t\t\tif containsCell and containsNeighbour then\n\t\t\t\tvalid = false\n\t\t\t\tbreak\n\t\t\tend\n\t\tend\n\t\tif not valid then break end\n\tend\n\tif valid then matches[#matches + 1] = tiling end\nend\n\nlocal cells = {}\nfor _, tiling in ipairs(matches) do\n\tfor _, contact in ipairs(state.contacts) do\n\t\tlocal cell = (contact.z * 4) + contact.x\n\t\tfor _, room in ipairs(tiling) do\n\t\t\tlocal hit = false\n\t\t\tfor _, roomCell in ipairs(room) do\n\t\t\t\tif roomCell == cell then hit = true break end\n\t\t\tend\n\t\t\tif hit then\n\t\t\t\tfor _, roomCell in ipairs(room) do cells[roomCell] = true end\n\t\t\tend\n\t\tend\n\tend\nend\nif #matches == 0 then\n\tfor _, contact in ipairs(state.contacts) do\n\t\tcells[(contact.z * 4) + contact.x] = true\n\tend\nend\n\nfor cell in pairs(cells) do\n\tlocal x = 223 + ((cell % 4) * 10)\n\tlocal z = 337 + (math.floor(cell / 4) * 10)\n\tdangerDrawer:addTimedCenteredRect(\n\t\ttimeout, x, eventArgs.y + 0.02, z, 10, 10, 0)\nend\ndata.northHornBeastCommittedCells = { token = token, cells = cells }\nstate.committed = true\nd(\"A Beast Unleashed L-room matches: \" .. tostring(#matches))\nself.used = true\n",
+						conditions = 
+						{
+							
+							{
+								"32000112-0000-4000-8000-000000000001",
+								true,
+							},
+							
+							{
+								"32000112-0000-4000-8000-000000000301",
+								true,
+							},
+						},
+						gVar = "ACR_RikuMNK3_CD",
+						name = "Draw dangerous Topaz rooms",
+						uuid = "32000112-0000-4000-8000-000000000201",
+						version = 2.1,
+					},
+				},
+				
+				{
+					data = 
+					{
+						aType = "Lua",
+						actionLua = "local drawer = TensorCore.getMoogleDrawer()\nlocal duration = eventArgs.duration or 5.7\nlocal firstTimeout = (duration + 0.3) * 1000\ndrawer:addTimedCone(\n\tfirstTimeout, eventArgs.x, eventArgs.y, eventArgs.z,\n\teventArgs.aoeLength or 45, math.pi, eventArgs.heading)\ndrawer:addTimedCone(\n\t3300, eventArgs.x, eventArgs.y, eventArgs.z,\n\teventArgs.aoeLength or 45, math.pi, eventArgs.heading + math.pi,\n\tfirstTimeout)\nd(\"A Beast Unleashed Claw/Tail\")\nself.used = true\n",
+						conditions = 
+						{
+							
+							{
+								"32000112-0000-4000-8000-000000000001",
+								true,
+							},
+							
+							{
+								"32000112-0000-4000-8000-000000000302",
+								true,
+							},
+						},
+						gVar = "ACR_RikuMNK3_CD",
+						name = "Draw Claw and Tail sequence",
+						uuid = "32000112-0000-4000-8000-000000000202",
+						version = 2.1,
+					},
+				},
+			},
+			conditions = 
+			{
+				
+				{
+					data = 
+					{
+						category = "Self",
+						conditionType = 8,
+						dequeueIfLuaFalse = true,
+						localmapid = 1346,
+						name = "North Horn",
+						uuid = "32000112-0000-4000-8000-000000000001",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						category = "Lua",
+						conditionLua = "return eventArgs.contentID == 14792 and eventArgs.aoeID == 48281\n",
+						dequeueIfLuaFalse = true,
+						name = "Topaz room contact AOE",
+						uuid = "32000112-0000-4000-8000-000000000301",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						category = "Lua",
+						conditionLua = "local id = eventArgs.aoeID\nreturn eventArgs.contentID == 14791 and (id == 48294 or id == 48295)\n",
+						dequeueIfLuaFalse = true,
+						name = "Claw or Tail AOE",
+						uuid = "32000112-0000-4000-8000-000000000302",
+						version = 3,
+					},
+				},
+			},
+			displayPath = "North Horn/Critical Encounters/A Beast Unleashed",
+			eventType = 18,
+			name = "[A Beast Unleashed] AOE Draws",
+			uuid = "32000112-0000-4000-8000-000000000999",
+			version = 2,
+		},
+	},
+	
+	{
+		data = 
+		{
 			displayPath = "North Horn/Critical Encounters",
 			name = "Appalling Behavior",
 			uuid = "799b84d6-0ec3-ea95-b1de-631c371b4e06",
@@ -20630,111 +20814,6 @@ local tbl =
 			eventType = 15,
 			name = "[AppallingBehavior] Store Order",
 			uuid = "db4af500-8c21-91b0-9d2b-2b18fddec1f9",
-			version = 2,
-		},
-	},
-	
-	{
-		data = 
-		{
-			actions = 
-			{
-				
-				{
-					data = 
-					{
-						aType = "Lua",
-						actionLua = "if data.appalingBehaviourAOEOrder == nil then\n    data.appalingBehaviourAOEOrder = {}\nend\n\nlocal lastIndex = #data.appallingBehaviorAOEOrder\n\nif lastIndex > 0 then\n    if eventArgs.a2 == 1 then\n        data.appallingBehaviorAOEOrder[lastIndex].type = \"cone\"\n    elseif eventArgs.a2 == 5 then\n        data.appallingBehaviorAOEOrder[lastIndex].type = \"circle\"\n    end\nend\n\nself.used = true",
-						conditions = 
-						{
-							
-							{
-								"e9acbcc6-dc1e-f791-afbf-64351a1c9e74",
-								true,
-							},
-							
-							{
-								"4dcc6558-a17e-4251-95bd-a3d0bd7e575a",
-								true,
-							},
-							
-							{
-								"4e151852-b0a1-23ef-8882-017a7b376d1d",
-								true,
-							},
-							
-							{
-								"3a88cfc4-3bcf-1701-a911-f98a6e3db192",
-								true,
-							},
-						},
-						gVar = "ACR_RikuWAR3_CD",
-						name = "Store Cone/Circle",
-						uuid = "955b5f57-e0b8-1e54-8129-887e67487db5",
-						version = 2.1,
-					},
-				},
-			},
-			conditions = 
-			{
-				
-				{
-					data = 
-					{
-						category = "Self",
-						conditionType = 8,
-						dequeueIfLuaFalse = true,
-						localmapid = 1346,
-						name = "North Horn",
-						uuid = "e9acbcc6-dc1e-f791-afbf-64351a1c9e74",
-						version = 3,
-					},
-				},
-				
-				{
-					data = 
-					{
-						category = "Event",
-						dequeueIfLuaFalse = true,
-						eventArgOptionType = 2,
-						eventEntityContentID = 2015274,
-						name = "Hidden Entity",
-						uuid = "4dcc6558-a17e-4251-95bd-a3d0bd7e575a",
-						version = 3,
-					},
-				},
-				
-				{
-					data = 
-					{
-						category = "Event",
-						dequeueIfLuaFalse = true,
-						eventArgType = 2,
-						eventIntValue = 1,
-						name = "a2 >= 1",
-						uuid = "4e151852-b0a1-23ef-8882-017a7b376d1d",
-						version = 3,
-					},
-				},
-				
-				{
-					data = 
-					{
-						category = "Event",
-						comparator = 2,
-						dequeueIfLuaFalse = true,
-						eventArgType = 2,
-						eventIntValue = 5,
-						name = "a2 <= 5",
-						uuid = "3a88cfc4-3bcf-1701-a911-f98a6e3db192",
-						version = 3,
-					},
-				},
-			},
-			displayPath = "North Horn/Critical Encounters/Appalling Behavior",
-			eventType = 20,
-			name = "[AppallingBehavior] Store Type",
-			uuid = "4cbd8d02-6e99-04ef-b984-8f4fc8b8774c",
 			version = 2,
 		},
 	},
@@ -20957,6 +21036,111 @@ local tbl =
 			version = 2,
 		},
 		inheritedIndex = 120,
+	},
+	
+	{
+		data = 
+		{
+			actions = 
+			{
+				
+				{
+					data = 
+					{
+						aType = "Lua",
+						actionLua = "if data.appalingBehaviourAOEOrder == nil then\n    data.appalingBehaviourAOEOrder = {}\nend\n\nlocal lastIndex = #data.appallingBehaviorAOEOrder\n\nif lastIndex > 0 then\n    if eventArgs.a2 == 1 then\n        data.appallingBehaviorAOEOrder[lastIndex].type = \"cone\"\n    elseif eventArgs.a2 == 5 then\n        data.appallingBehaviorAOEOrder[lastIndex].type = \"circle\"\n    end\nend\n\nself.used = true",
+						conditions = 
+						{
+							
+							{
+								"e9acbcc6-dc1e-f791-afbf-64351a1c9e74",
+								true,
+							},
+							
+							{
+								"4dcc6558-a17e-4251-95bd-a3d0bd7e575a",
+								true,
+							},
+							
+							{
+								"4e151852-b0a1-23ef-8882-017a7b376d1d",
+								true,
+							},
+							
+							{
+								"3a88cfc4-3bcf-1701-a911-f98a6e3db192",
+								true,
+							},
+						},
+						gVar = "ACR_RikuWAR3_CD",
+						name = "Store Cone/Circle",
+						uuid = "955b5f57-e0b8-1e54-8129-887e67487db5",
+						version = 2.1,
+					},
+				},
+			},
+			conditions = 
+			{
+				
+				{
+					data = 
+					{
+						category = "Self",
+						conditionType = 8,
+						dequeueIfLuaFalse = true,
+						localmapid = 1346,
+						name = "North Horn",
+						uuid = "e9acbcc6-dc1e-f791-afbf-64351a1c9e74",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						category = "Event",
+						dequeueIfLuaFalse = true,
+						eventArgOptionType = 2,
+						eventEntityContentID = 2015274,
+						name = "Hidden Entity",
+						uuid = "4dcc6558-a17e-4251-95bd-a3d0bd7e575a",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						category = "Event",
+						dequeueIfLuaFalse = true,
+						eventArgType = 2,
+						eventIntValue = 1,
+						name = "a2 >= 1",
+						uuid = "4e151852-b0a1-23ef-8882-017a7b376d1d",
+						version = 3,
+					},
+				},
+				
+				{
+					data = 
+					{
+						category = "Event",
+						comparator = 2,
+						dequeueIfLuaFalse = true,
+						eventArgType = 2,
+						eventIntValue = 5,
+						name = "a2 <= 5",
+						uuid = "3a88cfc4-3bcf-1701-a911-f98a6e3db192",
+						version = 3,
+					},
+				},
+			},
+			displayPath = "North Horn/Critical Encounters/Appalling Behavior",
+			eventType = 20,
+			name = "[AppallingBehavior] Store Type",
+			uuid = "4cbd8d02-6e99-04ef-b984-8f4fc8b8774c",
+			version = 2,
+		},
 	},
 	
 	{
