@@ -18023,7 +18023,7 @@ local tbl =
 					data = 
 					{
 						category = "Lua",
-						conditionLua = "return data.isRezzed == nil or data.isRezzed == false",
+						conditionLua = "local player = TensorCore.mGetPlayer()\nif not player or (player.localmapid ~= 1252 and player.localmapid ~= 1346) then return false end\nreturn data.isRezzed == nil or data.isRezzed == false",
 						dequeueIfLuaFalse = true,
 						name = "Check Variable",
 						uuid = "9e45f944-072d-e047-b62e-393353080bac",
@@ -18094,7 +18094,7 @@ local tbl =
 					data = 
 					{
 						category = "Lua",
-						conditionLua = "return data.wasRezzed == nil or data.wasRezzed == false",
+						conditionLua = "local player = TensorCore.mGetPlayer()\nif not player or (player.localmapid ~= 1252 and player.localmapid ~= 1346) then return false end\nreturn data.wasRezzed == nil or data.wasRezzed == false",
 						dequeueIfLuaFalse = true,
 						name = "Check Variable",
 						uuid = "2fa68570-4c16-0b05-8ff2-41fdb94e5df0",
@@ -18169,7 +18169,7 @@ local tbl =
 					data = 
 					{
 						category = "Lua",
-						conditionLua = "return data.wasRezzed == true and TimeSince(data.rezzTimer) >= 3000",
+						conditionLua = "local player = TensorCore.mGetPlayer()\nif not player or (player.localmapid ~= 1252 and player.localmapid ~= 1346) then return false end\nreturn data.wasRezzed == true and data.rezzTimer ~= nil and TimeSince(data.rezzTimer) >= 3000",
 						dequeueIfLuaFalse = true,
 						name = "Was Rezzed >= 5s",
 						uuid = "dd1ab9c9-a03e-cece-b5a1-c2d2a386a331",
@@ -18577,7 +18577,7 @@ local tbl =
 					data = 
 					{
 						aType = "Lua",
-						actionLua = "local now = Now()\n-- This module-wide watchdog survives replacement of pull-scoped data.\n-- Only its lock deadline is shared across pulls; casts remain in data.occultGaze.\nif OccultGazeFaceWatchdog == nil then\n    OccultGazeFaceWatchdog = {}\nend\nlocal guard = OccultGazeFaceWatchdog\nlocal state = data.occultGaze\n\nif guard.releaseAt ~= nil and now >= guard.releaseAt then\n    TensorCore.API.TensorACR.toggleLockFace(false)\n    TensorCore.API.TensorACR.setHardLockFace(false)\n    guard.releaseAt = nil\n    if state ~= nil then\n        for key in pairs(state.entries) do state.entries[key] = nil end\n        state.tracked, state.active, state.status = 0, 0, \"3s lock limit reached\"\n    end\n    self.used = true\n    return\nend\n\n-- Release a lock left by the previous two-slot implementation once on migration.\nif data.gazeLocked then\n    TensorCore.API.TensorACR.toggleLockFace(false)\n    TensorCore.API.TensorACR.setHardLockFace(false)\n    data.gazeLocked = nil\nend\n\nif state == nil then\n    self.used = true\n    return\nend\n\nlocal player = TensorCore.mGetPlayer()\nlocal onMap = player.localmapid == 1252 or player.localmapid == 1346\nlocal bearings = state.bearings\nlocal tracked, active = 0, 0\nlocal tau = 2 * math.pi\n\nfor key, gaze in pairs(state.entries) do\n    if now >= gaze.releaseAt then\n        state.entries[key] = nil\n    else\n        tracked = tracked + 1\n        if onMap and now >= gaze.lockAt then\n            local entity = TensorCore.mGetEntity(gaze.id)\n            local pos = entity ~= nil and entity.pos or gaze.pos\n            active = active + 1\n            bearings[active] = TensorCore.getHeadingToTarget(player.pos, pos) % tau\n        end\n    end\nend\nfor i = #bearings, active + 1, -1 do bearings[i] = nil end\nstate.tracked, state.active = tracked, active\n\nif active == 0 then\n    if guard.releaseAt ~= nil then\n        TensorCore.API.TensorACR.toggleLockFace(false)\n        TensorCore.API.TensorACR.setHardLockFace(false)\n        guard.releaseAt = nil\n    end\n    state.status = tracked > 0 and \"Waiting for final 0.5s\" or \"Waiting for channels\"\n    self.used = true\n    return\nend\n\n-- Only activate or update the facing lock while the ACR is active.\nif not ACR.IsActive() then\n    state.status = \"ACR inactive\"\n    self.used = true\n    return\nend\n\n-- Midpoint of the largest source-free angular gap maximizes the minimum\n-- angular distance to every active gaze. This also handles the 0/2*pi seam.\ntable.sort(bearings)\nlocal largestGap, heading = -1, 0\nfor i = 1, active do\n    local nextBearing = i < active and bearings[i + 1] or bearings[1] + tau\n    local gap = nextBearing - bearings[i]\n    if gap > largestGap then\n        largestGap = gap\n        heading = (bearings[i] + gap / 2) % tau\n    end\nend\nstate.clearance = largestGap / 2\nstate.status = \"Lock Face active\"\nTensorCore.API.TensorACR.setLockFaceHeading(heading)\nTensorCore.API.TensorACR.setHardLockFace(true)\nTensorCore.API.TensorACR.toggleLockFace(true)\nif guard.releaseAt == nil then guard.releaseAt = now + 3000 end\n\nself.used = true",
+						actionLua = "local now = Now()\n-- This module-wide watchdog survives replacement of pull-scoped data.\n-- Only its lock deadline is shared across pulls; casts remain in data.occultGaze.\nif OccultGazeFaceWatchdog == nil then\n    OccultGazeFaceWatchdog = {}\nend\nlocal guard = OccultGazeFaceWatchdog\nlocal state = data.occultGaze\n\nlocal function releaseOwnedLock()\n    if not guard.releaseAt then return end\n    TensorCore.API.TensorACR.toggleLockFace(false)\n    TensorCore.API.TensorACR.setHardLockFace(false)\n    guard.releaseAt = nil\nend\nself.used = true\nlocal player = TensorCore.mGetPlayer()\nif not state or not player or not player.pos or player.alive == false\n    or (player.localmapid ~= 1252 and player.localmapid ~= 1346) then\n    releaseOwnedLock()\n    data.occultGaze = nil\n    return\nend\nif guard.releaseAt and now >= guard.releaseAt then\n    releaseOwnedLock()\n    for key in pairs(state.entries) do state.entries[key] = nil end\n    state.tracked, state.active, state.status = 0, 0, \"3s lock limit reached\"\n    return\nend\nlocal bearings = state.bearings\nlocal tracked, active = 0, 0\nlocal tau = 2 * math.pi\n\nfor key, gaze in pairs(state.entries) do\n    if now >= gaze.releaseAt then\n        state.entries[key] = nil\n    else\n        tracked = tracked + 1\n        if now >= gaze.lockAt then\n            local entity = TensorCore.mGetEntity(gaze.id)\n            local pos = entity ~= nil and entity.pos or gaze.pos\n            if pos then\n                active = active + 1\n                bearings[active] = TensorCore.getHeadingToTarget(player.pos, pos) % tau\n            end\n        end\n    end\nend\nfor i = #bearings, active + 1, -1 do bearings[i] = nil end\nstate.tracked, state.active = tracked, active\n\nif active == 0 then\n    releaseOwnedLock()\n    state.status = tracked > 0 and \"Waiting for final 0.5s\" or \"Waiting for channels\"\n    self.used = true\n    return\nend\n\n-- Only activate or update the facing lock while the ACR is active.\nif not ACR.IsActive() then\n    releaseOwnedLock()\n    state.status = \"ACR inactive\"\n    self.used = true\n    return\nend\n\n-- Midpoint of the largest source-free angular gap maximizes the minimum\n-- angular distance to every active gaze. This also handles the 0/2*pi seam.\ntable.sort(bearings)\nlocal largestGap, heading = -1, 0\nfor i = 1, active do\n    local nextBearing = i < active and bearings[i + 1] or bearings[1] + tau\n    local gap = nextBearing - bearings[i]\n    if gap > largestGap then\n        largestGap = gap\n        heading = (bearings[i] + gap / 2) % tau\n    end\nend\nstate.clearance = largestGap / 2\nstate.status = \"Lock Face active\"\nTensorCore.API.TensorACR.setLockFaceHeading(heading)\nTensorCore.API.TensorACR.setHardLockFace(true)\nTensorCore.API.TensorACR.toggleLockFace(true)\nif guard.releaseAt == nil then guard.releaseAt = now + 3000 end\n\nself.used = true",
 						gVar = "ACR_RikuWAR3_CD",
 						name = "Resolve Gazes and 3s Watchdog",
 						uuid = "5e58978f-57b2-7b38-8327-6269b5b4be39",
@@ -19446,190 +19446,6 @@ local tbl =
 			name = "[DeathClaw] Crosshatch OnEntityChannel",
 			throttleTime = 500,
 			uuid = "ba99423d-bf7c-c3e2-b84b-ae7da56bc69e",
-			version = 2,
-		},
-	},
-	
-	{
-		data = 
-		{
-			actions = 
-			{
-				
-				{
-					data = 
-					{
-						aType = "Lua",
-						actionLua = "self.used = true",
-						conditions = 
-						{
-							
-							{
-								"162641a4-b299-b4e9-83a0-bd3da968ac8a",
-								true,
-							},
-							
-							{
-								"d87b88ed-15b7-3126-8ab9-02a737bc5b37",
-								true,
-							},
-						},
-						gVar = "ACR_RikuMNK3_CD",
-						uuid = "0c6ea1e6-0a85-5253-ad24-e7ce49b39bda",
-						version = 2.1,
-					},
-				},
-				
-				{
-					data = 
-					{
-						aType = "Lua",
-						actionLua = "self.used = true",
-						conditions = 
-						{
-							
-							{
-								"162641a4-b299-b4e9-83a0-bd3da968ac8a",
-								true,
-							},
-							
-							{
-								"89351613-c8ea-8c06-a135-184e8bd4eec9",
-								true,
-							},
-						},
-						gVar = "ACR_RikuMNK3_CD",
-						uuid = "4b220914-a606-b0d0-b801-54b741def816",
-						version = 2.1,
-					},
-				},
-				
-				{
-					data = 
-					{
-						aType = "Lua",
-						actionLua = "local ent = TensorCore.mGetEntity(eventArgs.entityID)\nTensorCore.getMoogleDrawer():addTimedCone((eventArgs.channelTimeMax*1000)-500,ent.pos.x,ent.pos.y,ent.pos.z,40,math.rad(90),ent.pos.h-math.pi/2)\nTensorCore.getMoogleDrawer():addTimedCone((eventArgs.channelTimeMax*1000)-500,ent.pos.x,ent.pos.y,ent.pos.z,40,math.rad(90),ent.pos.h+math.pi/2)\nself.used = true",
-						conditions = 
-						{
-							
-							{
-								"162641a4-b299-b4e9-83a0-bd3da968ac8a",
-								true,
-							},
-							
-							{
-								"d87b88ed-15b7-3126-8ab9-02a737bc5b37",
-								true,
-							},
-						},
-						gVar = "ACR_RikuMNK3_CD",
-						name = "Horizontal",
-						uuid = "af2407d0-4ace-3dd7-8c61-b088dd3730e2",
-						version = 2.1,
-					},
-				},
-				
-				{
-					data = 
-					{
-						aType = "Lua",
-						actionLua = "local ent = TensorCore.mGetEntity(eventArgs.entityID)\nTensorCore.getMoogleDrawer():addTimedCone((eventArgs.channelTimeMax*1000)-500,ent.pos.x,ent.pos.y,ent.pos.z,40,math.rad(90),ent.pos.h)\nTensorCore.getMoogleDrawer():addTimedCone((eventArgs.channelTimeMax*1000)-500,ent.pos.x,ent.pos.y,ent.pos.z,40,math.rad(90),ent.pos.h+math.pi)\nself.used = true",
-						conditions = 
-						{
-							
-							{
-								"162641a4-b299-b4e9-83a0-bd3da968ac8a",
-								true,
-							},
-							
-							{
-								"89351613-c8ea-8c06-a135-184e8bd4eec9",
-								true,
-							},
-							
-							{
-								"0e9fa33a-38c1-2338-9f85-75d9ce25bc7c",
-								true,
-							},
-						},
-						gVar = "ACR_RikuMNK3_CD",
-						name = "Vertical",
-						uuid = "b456e23d-056a-a296-8a67-03c1a63ffd31",
-						version = 2.1,
-					},
-				},
-			},
-			conditions = 
-			{
-				
-				{
-					data = 
-					{
-						category = "Event",
-						dequeueIfLuaFalse = true,
-						eventArgOptionType = 3,
-						eventArgType = 2,
-						eventSpellID = 41324,
-						name = "Horizontal Crosshatch",
-						spellIDList = 
-						{
-							41324,
-							41331,
-						},
-						uuid = "d87b88ed-15b7-3126-8ab9-02a737bc5b37",
-						version = 3,
-					},
-				},
-				
-				{
-					data = 
-					{
-						category = "Event",
-						dequeueIfLuaFalse = true,
-						eventArgOptionType = 3,
-						eventArgType = 2,
-						eventSpellID = 41323,
-						name = "Vertical Crosshatch",
-						spellIDList = 
-						{
-							41323,
-							41330,
-						},
-						uuid = "89351613-c8ea-8c06-a135-184e8bd4eec9",
-						version = 3,
-					},
-				},
-				
-				{
-					data = 
-					{
-						category = "Self",
-						conditionType = 8,
-						dequeueIfLuaFalse = true,
-						localmapid = 1252,
-						name = "South Horn",
-						uuid = "162641a4-b299-b4e9-83a0-bd3da968ac8a",
-						version = 3,
-					},
-				},
-				
-				{
-					data = 
-					{
-						category = "Lua",
-						conditionLua = "local player = TensorCore.mGetPlayer()\nreturn TensorCore.getDistance2d(player.pos, { h = 0, x = 680, y = 74, z = 534 }) < 40",
-						dequeueIfLuaFalse = true,
-						name = "In Deathclaw Arena",
-						uuid = "0e9fa33a-38c1-2338-9f85-75d9ce25bc7c",
-						version = 3,
-					},
-				},
-			},
-			displayPath = "South Horn/Critical Encounters/Death Claw",
-			eventType = 3,
-			name = "[DeathClaw] Crosshatch OnEntityChannel",
-			throttleTime = 500,
-			uuid = "0baa1914-abcd-7175-8f51-0d15fb256a1b",
 			version = 2,
 		},
 	},

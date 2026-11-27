@@ -87,4 +87,6 @@ Only a few reactions ship disabled. Everything else is on.
 
 ## Changelog
 
+- Scoped resurrection tracking to Occult Crescent, hardened gaze lock cleanup during transitions, and removed duplicate Death Claw Crosshatch draws. (27-11-2026)
+
 - Occult Crescent handles missing Moogle Telegraphs settings during setup and still draws Death Claw Clawmarks. (27-11-2026)
