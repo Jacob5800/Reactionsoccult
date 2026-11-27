@@ -84,3 +84,7 @@ Only a few reactions ship disabled. Everything else is on.
 - Reactions only fire while the bot is running and you are in OC maps (`1252` / `1346`).
 - Phantom abilities are queued through ACR `_Hotbar_DutyActionN` flags so they weave with your rotation.
 - If draws look wrong or missing, confirm Argus + Moogle Telegraphs are loaded.
+
+## Changelog
+
+- Occult Crescent handles missing Moogle Telegraphs settings during setup and still draws Death Claw Clawmarks. (27-11-2026)
